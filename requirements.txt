@@ -1,0 +1,7 @@
+# Python dependencies for AirScope data analysis
+pandas>=2.0.0
+pandas>=2.0
+matplotlib>=3.7
+plotly>=5.0
+requests>=2.31
+python-dotenv>=1.0

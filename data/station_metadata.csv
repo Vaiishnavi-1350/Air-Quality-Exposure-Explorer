@@ -1,0 +1,648 @@
+station_id,station_name,city_name
+site_6010,"Police Line, Sri Vijaya Puram - ANPCC",Sri Vijaya Puram
+site_1406,"Secretariat, Amaravati - APPCB",Amaravati
+site_5632,"Gulzarpet, Anantapur - APPCB",Anantapur
+site_5665,"Gangineni Cheruvu, Chittoor - APPCB",Chittoor
+site_6086,"District Court, Eluru - APPCB",Eluru
+site_6084,"Rajendra Nagar North, Guntur - APPCB",Guntur
+site_5693,"Yerramukkapalli, Kadapa - APPCB",Kadapa
+site_100399,"Rama Rao Peta, Kakinada - APPCB",Kakinada
+site_100387,"Sita Rama Nagar, Kurnool - APPCB",Kurnool
+site_6085,"Srinivas Nagar Colony, Machilipatnam - APPCB",Machilipatnam
+site_6087,"Ambedkar Nagar, Nellore - APPCB",Nellore
+site_100396,"Jakrama Nagar, Ongole - APPCB",Ongole
+site_1399,"Anand Kala Kshetram, Rajamahendravaram - APPCB",Rajamahendravaram
+site_100398,"Chinna Bharatham Colony, Srikakulam - APPCB",Srikakulam
+site_258,"Toll Gate, Tirumala - APPCB",Tirumala
+site_5666,"Vaikuntapuram, Tirupati - APPCB",Tirupati
+site_5848,"HB Colony, Vijayawada - APPCB",Vijayawada
+site_5685,"Kanuru, Vijayawada - APPCB",Vijayawada
+site_5849,"Rajiv Gandhi Park, Vijayawada - APPCB",Vijayawada
+site_5981,"Rajiv Nagar, Vijayawada - APPCB",Vijayawada
+site_260,"GVM Corporation, Visakhapatnam - APPCB",Visakhapatnam
+site_5446,"Naharlagun, Naharlagun - APSPCB",Naharlagun
+site_5669,"Central Academy for SFS, Byrnihat - PCBA",Byrnihat
+site_5651,"IITG, Guwahati - PCBA",Guwahati
+site_5683,"LGBI Airport, Guwahati - PCBA",Guwahati
+site_5417,"Pan Bazaar, Guwahati - PCBA",Guwahati
+site_5073,"Railway Colony, Guwahati - PCBA",Guwahati
+site_5706,"Christianpatty, Nagaon - PCBA",Nagaon
+site_5668,"Bata Chowk, Nalbari - PCBA",Nalbari
+site_5684,"Tarapur, Silchar - PCBA",Silchar
+site_5658,"Girls College, Sivasagar - PCBA",Sivasagar
+site_5539,"Kharahiya Basti, Araria - BSPCB",Araria
+site_5538,"New DM Office, Arrah - BSPCB",Arrah
+site_5544,"Gurdeo Nagar, Aurangabad - BSPCB",Aurangabad
+site_5540,"Lohiyanagar, Begusarai - BSPCB",Begusarai
+site_5476,"Kamalnath Nagar, Bettiah - BSPCB",Bettiah
+site_5543,"DM Office_Kachari Chowk, Bhagalpur - BSPCB",Bhagalpur
+site_5541,"Mayaganj, Bhagalpur - BSPCB",Bhagalpur
+site_5481,"D M Colony, Bihar Sharif - BSPCB",Bihar Sharif
+site_5542,"Charitra Van, Buxar - BSPCB",Buxar
+site_5545,"Darshan Nagar, Chhapra - BSPCB",Chhapra
+site_5477,"Town Hall - Lal Bagh, Darbhanga - BSPCB",Darbhanga
+site_159,"Collectorate, Gaya - BSPCB",Gaya
+site_5548,"Kareemganj, Gaya - BSPCB",Gaya
+site_5338,"SFTI Kusdihra, Gaya - BSPCB",Gaya
+site_100432,"Samrat Ashok Nagar, Gopalganj-BSPCB",Gopalganj
+site_5337,"Industrial Area, Hajipur - BSPCB",Hajipur
+site_100421,"DFO Office Campus , Jamui - BSPCB",Jamui
+site_5546,"Mirchaibari, Katihar - BSPCB",Katihar
+site_5547,"SDM Office_Khagra, Kishanganj - BSPCB",Kishanganj
+site_100424,"Forest Office , Kiul - BSPCB",Kiul
+site_100420,"Bhoop Narayan Singh Colony, Madhubani - BSPCB",Madhubani
+site_5550,"Forest Rest House, Manguraha - BSPCB",Manguraha
+site_5478,"Gandak Colony, Motihari - BSPCB",Motihari
+site_5490,"Town Hall, Munger - BSPCB",Munger
+site_5370,"Buddha Colony, Muzaffarpur - BSPCB",Muzaffarpur
+site_5479,"MIT-Daudpur Kothi, Muzaffarpur - BSPCB",Muzaffarpur
+site_158,"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",Muzaffarpur
+site_5336,"DRM Office Danapur, Patna - BSPCB",Patna
+site_5335,"Govt. High School Shikarpur, Patna - BSPCB",Patna
+site_157,"IGSC Planetarium Complex, Patna - BSPCB",Patna
+site_5261,"Muradpur, Patna - BSPCB",Patna
+site_5262,"Rajbansi Nagar, Patna - BSPCB",Patna
+site_5263,"Samanpura, Patna - BSPCB",Patna
+site_5549,"Mariam Nagar, Purnia - BSPCB",Purnia
+site_5489,"Dangi Tola, Rajgir - BSPCB",Rajgir
+site_5551,"Police Line, Saharsa - BSPCB",Saharsa
+site_5552,"DM Office_Kasipur, Samastipur - BSPCB",Samastipur
+site_5485,"Dada Peer, Sasaram - BSPCB",Sasaram
+site_100419,"Dumra, Sitamardhi - BSPCB",Sitamarhi
+site_5553,"Chitragupta Nagar, Siwan - BSPCB",Siwan
+site_5491,"Sector 22, Chandigarh - CPCC",Chandigarh
+site_5127,"Sector-25, Chandigarh - CPCC",Chandigarh
+site_5582,"Sector-53, Chandigarh - CPCC",Chandigarh
+site_5660,"32Bungalows, Bhilai - CECB",Bhilai
+site_5536,"Civic Center, Bhilai - Bhilai Steel Plant",Bhilai
+site_5659,"Hathkhoj, Bhilai - CECB",Bhilai
+site_5503,"Mangala, Bilaspur - NTPC",Bilaspur
+site_5689,"Nawapara SECL Colony, Chhal - CECB",Chhal
+site_5656,"Rampur, Korba - CECB",Korba
+site_5657,"Urja Nagar, Korba - CECB",Korba
+site_5690,"OP Jindal School, Kunjemura - CECB",Kunjemura
+site_5691,"Govt. Higher Secondary School, Milupara - CECB",Milupara
+site_5652,"AIIMS, Raipur - CECB",Raipur
+site_5655,"Bhatagaon New ISBT, Raipur - CECB",Raipur
+site_5654,"Krishak Nagar, Raipur - CECB",Raipur
+site_5653,"Siltara Phase-II, Raipur - CECB",Raipur
+site_5692,"OP Jindal Industrial Park, Tumidih - CECB",Tumidih
+site_5024,"Alipur, Delhi - DPCC",Delhi
+site_301,"Anand Vihar, Delhi - DPCC",Delhi
+site_1420,"Ashok Vihar, Delhi - DPCC",Delhi
+site_108,"Aya Nagar, Delhi - IITM",Delhi
+site_100409,"Badarpur, Delhi-DPCC",Delhi
+site_1560,"Bawana, Delhi - DPCC",Delhi
+site_104,"Burari Crossing, Delhi - IITM",Delhi
+site_100408,"Burari, Delhi-DPCC",Delhi
+site_103,"CRRI Mathura Road, Delhi - IITM",Delhi
+site_6078,"Cantonment Area, Delhi - DPCC",Delhi
+site_5393,"Chandni Chowk, Delhi - IITM",Delhi
+site_100410,"Chhawla, Delhi-DPCC",Delhi
+site_6079,"Commonwealth Sports Complex, Delhi - DPCC",Delhi
+site_118,"DTU, Delhi - CPCB",Delhi
+site_1421,"Dr. Karni Singh Shooting Range, Delhi - DPCC",Delhi
+site_1422,"Dwarka-Sector 8, Delhi - DPCC",Delhi
+site_100418,"Ghoga, Delhi-DPCC",Delhi
+site_100413,"Ghummanhera, Delhi-DPCC",Delhi
+site_106,"IGI Airport (T3), Delhi - IITM",Delhi
+site_6080,"IGNOU_Maidan Garhi, Delhi - DPCC",Delhi
+site_114,"IHBAS, Dilshad Garden, Delhi - CPCB",Delhi
+site_6060,"IIT Delhi, Delhi - IITM",Delhi
+site_109,"IMD Lodhi Road, Delhi - IITM",Delhi
+site_117,"ITO, Delhi - CPCB",Delhi
+site_6076,"JNU, Delhi - DPCC",Delhi
+site_1423,"Jahangirpuri, Delhi - DPCC",Delhi
+site_1424,"Jawaharlal Nehru Stadium, Delhi - DPCC",Delhi
+site_100412,"Jharoda Kalan, Delhi-DPCC",Delhi
+site_100415,"Karala, Delhi-DPCC",Delhi
+site_5395,"Lodhi Road, Delhi - IITM",Delhi
+site_100407,"Maidan Garhi, Delhi-DPCC",Delhi
+site_1425,"Major Dhyan Chand National Stadium, Delhi - DPCC",Delhi
+site_122,"Mandir Marg, Delhi - DPCC",Delhi
+site_1561,"Mundka, Delhi - DPCC",Delhi
+site_100423,"NIH Narela, Delhi - DPCC",Delhi
+site_115,"NSIT Dwarka, Delhi - CPCB",Delhi
+site_6077,"NSUT Jaffarpur, Delhi - DPCC",Delhi
+site_1427,"Najafgarh, Delhi - DPCC",Delhi
+site_100422,"Nangloi, Delhi-DPCC",Delhi
+site_1426,"Narela, Delhi - DPCC",Delhi
+site_1429,"Nehru Nagar, Delhi - DPCC",Delhi
+site_105,"North Campus, DU, Delhi - IITM",Delhi
+site_1428,"Okhla Phase-2, Delhi - DPCC",Delhi
+site_1431,"Patparganj, Delhi - DPCC",Delhi
+site_125,"Punjabi Bagh, Delhi - DPCC",Delhi
+site_1563,"Pusa, Delhi - DPCC",Delhi
+site_107,"Pusa, Delhi - IITM",Delhi
+site_124,"R K Puram, Delhi - DPCC",Delhi
+site_1430,"Rohini, Delhi - DPCC",Delhi
+site_113,"Shadipur, Delhi - CPCB",Delhi
+site_119,"Sirifort, Delhi - CPCB",Delhi
+site_1432,"Sonia Vihar, Delhi - DPCC",Delhi
+site_1562,"Sri Aurobindo Marg, Delhi - DPCC",Delhi
+site_6081,"Talkatora Garden, Delhi - DPCC",Delhi
+site_100417,"Tikri Kalan, Delhi-DPCC",Delhi
+site_100416,"Uttam Nagar, Delhi-DPCC",Delhi
+site_100411,"Vasundhara Enclave, Delhi - DPCC",Delhi
+site_1435,"Vivek Vihar, Delhi - DPCC",Delhi
+site_1434,"Wazirpur, Delhi - DPCC",Delhi
+site_5453,"Chandkheda, Ahmedabad - IITM",Ahmedabad
+site_5450,"Gyaspur, Ahmedabad - IITM",Ahmedabad
+site_308,"Maninagar, Ahmedabad - GPCB",Ahmedabad
+site_5452,"Raikhad, Ahmedabad - IITM",Ahmedabad
+site_5451,"Rakhial, Ahmedabad - IITM",Ahmedabad
+site_5454,"SAC ISRO Bopal, Ahmedabad - IITM",Ahmedabad
+site_5455,"SAC ISRO Satellite, Ahmedabad - IITM",Ahmedabad
+site_5456,"SVPI Airport Hansol, Ahmedabad - IITM",Ahmedabad
+site_5449,"Sardar Vallabhbhai Patel Stadium, Ahmedabad - IITM",Ahmedabad
+site_5065,"GIDC, Ankleshwar - GPCB",Ankleshwar
+site_6064,"Vidhyanagar, Bhavnagar - Nexteng Enviro",Bhavnagar
+site_5458,"GIFT City, Gandhinagar - IITM",Gandhinagar
+site_5457,"IIPHG Lekawada, Gandhinagar - IITM",Gandhinagar
+site_5066,"Sector-10, Gandhinagar - GPCB",Gandhinagar
+site_6067,"Sadanand Nagar, Mehsana - Nexteng Enviro",Mehsana
+site_5274,"GIDC, Nandesari - Nandesari Ind. Association",Nandesari
+site_6068,"Mavdi, Rajkot - Nexteng Enviro",Rajkot
+site_6066,"Katargam, Surat - Nexteng Enviro",Surat
+site_5664,"Science Center, Surat - SMC",Surat
+site_6065,"Bapunagar, Vadodara - Nexteng Enviro",Vadodara
+site_5071,"Phase-1 GIDC, Vapi - GPCB",Vapi
+site_5067,"Phase-4 GIDC, Vatva - GPCB",Vatva
+site_5052,"Patti Mehar, Ambala - HSPCB",Ambala
+site_5045,"Arya Nagar, Bahadurgarh - HSPCB",Bahadurgarh
+site_5060,"Nathu Colony, Ballabgarh - HSPCB",Ballabgarh
+site_5047,"H.B. Colony, Bhiwani - HSPCB",Bhiwani
+site_5339,"Mini Secretariat, Charkhi Dadri - HSPCB",Charkhi Dadri
+site_5044,"Municipal Corporation Office, Dharuhera -  HSPCB",Dharuhera
+site_5340,"New Industrial Town, Faridabad - HSPCB",Faridabad
+site_263,"Sector 11, Faridabad - HSPCB",Faridabad
+site_5342,"Sector 11, Faridabad - HSPCB",Faridabad
+site_5341,"Sector 30, Faridabad - HSPCB",Faridabad
+site_5054,"Huda Sector, Fatehabad - HSPCB",Fatehabad
+site_5025,"NISE Gwal Pahari, Gurugram - IITM",Gurugram
+site_5345,"Sector-51, Gurugram - HSPCB",Gurugram
+site_5344,"Teri Gram, Gurugram - HSPCB",Gurugram
+site_146,"Vikas Sadan, Gurugram - HSPCB",Gurugram
+site_5057,"Urban Estate-II, Hisar - HSPCB",Hisar
+site_5056,"Police Lines, Jind - HSPCB",Jind
+site_5072,"Rishi Nagar, Kaithal - HSPCB",Kaithal
+site_5049,"Sector-12, Karnal - HSPCB",Karnal
+site_5043,"Sector-7, Kurukshetra - HSPCB",Kurukshetra
+site_5055,"General Hospital, Mandikhera(Nuh) - HSPCB",Mandikhera
+site_5039,"Sector-2 IMT, Manesar - HSPCB",Manesar
+site_5053,"Shastri Nagar, Narnaul - HSPCB",Narnaul
+site_5050,"Shyam Nagar, Palwal - HSPCB",Palwal
+site_6011,"Amity University, Panchgaon - IITM",Panchgaon
+site_161,"Sector-6, Panchkula - HSPCB",Panchkula
+site_5048,"Sector-18, Panipat - HSPCB",Panipat
+site_147,"MD University, Rohtak - HSPCB",Rohtak
+site_5051,"F-Block, Sirsa - HSPCB",Sirsa
+site_5041,"Murthal, Sonipat - HSPCB",Sonipat
+site_5046,"Gobind Pura, Yamuna Nagar - HSPCB",Yamuna Nagar
+site_5586,"HIMUDA Complex Phase-1, Baddi - HPPCB",Baddi
+site_6062,"Khrew, Pampore - JKPCC",Pampore
+site_6061,"Khunmoh, Srinagar - JKPCC",Srinagar
+site_5424,"Rajbagh, Srinagar - JKPCC",Srinagar
+site_5827,"Kalakusuma, Dhanbad - DMC",Dhanbad
+site_5710,"Sardar Patel Nagar, Dhanbad - JSPCB",Dhanbad
+site_254,"Tata Stadium, Jorapokhar - JSPCB",Jorapokhar
+site_5832,"Mohalbani Ghat, Pathardih - DMC",Pathardih
+site_5264,"Vidayagiri, Bagalkot - KSPCB",Bagalkot
+site_5432,"Ramteerth Nagar, Belgaum - KSPCB",Belgaum
+site_162,"BTM Layout, Bengaluru - CPCB",Bengaluru
+site_164,"BWSSB Kadabesanahalli, Bengaluru - CPCB",Bengaluru
+site_1553,"Bapuji Nagar, Bengaluru - KSPCB",Bengaluru
+site_165,"City Railway Station, Bengaluru - KSPCB",Bengaluru
+site_1554,"Hebbal, Bengaluru - KSPCB",Bengaluru
+site_1555,"Hombegowda Nagar, Bengaluru - KSPCB",Bengaluru
+site_1556,"Jayanagar 5th Block, Bengaluru - KSPCB",Bengaluru
+site_5729,"Jigani, Bengaluru - KSPCB",Bengaluru
+site_5681,"Kasturi Nagar, Bengaluru - KSPCB",Bengaluru
+site_163,"Peenya, Bengaluru - CPCB",Bengaluru
+site_5678,"RVCE-Mailasandra, Bengaluru - KSPCB",Bengaluru
+site_166,"Sanegurava Halli, Bengaluru - KSPCB",Bengaluru
+site_5686,"Shivapura_Peenya, Bengaluru - KSPCB",Bengaluru
+site_1558,"Silk Board, Bengaluru - KSPCB",Bengaluru
+site_5418,"Naubad, Bidar - KSPCB",Bidar
+site_5124,"Urban, Chamarajanagar - KSPCB",Chamarajanagar
+site_1557,"Chikkaballapur Rural, Chikkaballapur - KSPCB",Chikkaballapur
+site_5265,"Kalyana Nagara, Chikkamagaluru - KSPCB",Chikkamagaluru
+site_5422,"Devaraj Urs Badavane, Davanagere - KSPCB",Davanagere
+site_5638,"Kalabhavan, Dharwad - KSPCB",Dharwad
+site_5419,"Panchal Nagar, Gadag - KSPCB",Gadag
+site_5448,"B.Katihalli, Hassan - KSPCB",Hassan
+site_5420,"Ashwini Nagar, Haveri - KSPCB",Haveri
+site_1447,"Deshpande Nagar, Hubballi - KSPCB",Hubballi
+site_5680,"Lingaraj Nagar, Hubballi - KSPCB",Hubballi
+site_1565,"Lal Bahadur Shastri Nagar, Kalaburagi - KSPCB",Kalaburagi
+site_5679,"Mahatma Basaveswar Colony, Kalaburgi - KSPCB",Kalaburagi
+site_5853,"KHB Colony, Karwar - KSPCB",Karwar
+site_1551,"Tamaka Ind. Area, Kolar - KSPCB",Kolar
+site_5415,"Diwator Nagar, Koppal - KSPCB",Koppal
+site_5391,"Stuart Hill, Madikeri - KSPCB",Madikeri
+site_5421,"Kadri, Mangalore - KSPCB",Mangalore
+site_5125,"Hebbal 1st Stage, Mysuru - KSPCB",Mysuru
+site_5414,"Haji Colony, Raichur - KSPCB",Raichur
+site_5255,"Vijay Nagar, Ramanagara - KSPCB",Ramanagara
+site_5266,"Vinoba Nagara, Shivamogga - KSPCB",Shivamogga
+site_5682,"Thimmalapura, Tumakuru - KSPCB",Tumakuru
+site_5433,"Brahmagiri, Udupi - KSPCB",Udupi
+site_5267,"Ibrahimpur, Vijayapura - KSPCB",Vijayapura
+site_5254,"Collector Office, Yadgir - KSPCB",Yadgir
+site_5105,"Udyogamandal, Eloor - Kerala PCB",Eloor
+site_5272,"Kacheripady, Ernakulam - Kerala PCB",Ernakulam
+site_5276,"Thavakkara, Kannur - Kerala PCB",Kannur
+site_5270,"Vyttila, Kochi - Kerala PCB",Kochi
+site_5334,"Polayathode, Kollam - Kerala PCB",Kollam
+site_5271,"Palayam, Kozhikode - Kerala PCB",Kozhikode
+site_5331,"Kariavattom, Thiruvananthapuram - Kerala PCB",Thiruvananthapuram
+site_252,"Plammoodu, Thiruvananthapuram - Kerala PCB",Thiruvananthapuram
+site_5390,"Corporation Ground, Thrissur - Kerala PCB",Thrissur
+site_100397,"Skara Yokma, Leh - LPCC",Leh
+site_5708,"Idgah Hills, Bhopal - MPPCB",Bhopal
+site_5650,"Paryavaran Parisar, Bhopal - MPPCB",Bhopal
+site_5247,"T T Nagar, Bhopal - MPPCB",Bhopal
+site_5040,"Shrivastav Colony, Damoh - MPPCB",Damoh
+site_1404,"Bhopal Chauraha, Dewas - MPPCB",Dewas
+site_5273,"City Center, Gwalior - MPPCB",Gwalior
+site_5667,"Deen Dayal Nagar, Gwalior - MPPCB",Gwalior
+site_5661,"Maharaj Bada, Gwalior - MPPCB",Gwalior
+site_5275,"Phool Bagh, Gwalior - Mondelez Ind. Food",Gwalior
+site_5857,"Airport Area, Indore - IMC",Indore
+site_5248,"Chhoti Gwaltoli, Indore - MPPCB",Indore
+site_5856,"Maguda Nagar, Indore - IMC",Indore
+site_5855,"Regional Park, Indore - IMC",Indore
+site_5854,"Residency Area, Indore - IMC",Indore
+site_5709,"Vijay Nagar Scheme-78, Indore - Glenmark",Indore
+site_5965,"Govindh Bhavan Colony, Jabalpur - JMC",Jabalpur
+site_5817,"Gupteshwar, Jabalpur - JMC",Jabalpur
+site_5249,"Marhatal, Jabalpur - MPPCB",Jabalpur
+site_5816,"Suhagi, Jabalpur - JMC",Jabalpur
+site_5250,"Gole Bazar, Katni - MPPCB",Katni
+site_5068,"Sahilara, Maihar - KJS Cements",Maihar
+site_1403,"Sector-D Industrial Area, Mandideep - MPPCB",Mandideep
+site_1402,"Sector-2 Industrial Area, Pithampur - MPPCB",Pithampur
+site_5042,"Shasthri Nagar, Ratlam - IPCA Lab",Ratlam
+site_5662,"Civil Lines, Sagar - MPPCB",Sagar
+site_5269,"Deen Dayal Nagar, Sagar - MPPCB",Sagar
+site_1433,"Bandhavgar Colony, Satna - Birla Cement",Satna
+site_1401,"Suryakiran Bhawan NCL, Singrauli - MPPCB",Singrauli
+site_1400,"Mahakaleshwar Temple, Ujjain - MPPCB",Ujjain
+site_6063,"Mahashweta Nagar, Ujjain - MPPCB",Ujjain
+site_5785,"Tarakpur, Ahmednagar - MPCB",Ahmednagar
+site_5784,"Ramdaspeth, Akola - MPCB",Akola
+site_6073,"Chinchpada, Ambernath - MPCB",Ambernath
+site_5786,"Shivneri Colony, Amravati - MPCB",Amravati
+site_5787,"Shri Shivaji Science College, Amravati - MPCB",Amravati
+site_5788,"MIDC Chilkalthana, Aurangabad - MPCB",Aurangabad
+site_198,"More Chowk Waluj, Aurangabad - MPCB",Aurangabad
+site_5789,"Rachnakar Colony, Aurangabad - MPCB",Aurangabad
+site_5798,"Katrap, Badlapur - MPCB",Badlapur
+site_6071,"Bir, Beed - MPCB",Beed
+site_5804,"CBD Belapur, Belapur - MPCB",Belapur
+site_5813,"Gokul Nagar, Bhiwandi - MPCB",Bhiwandi
+site_5809,"Khaira, Boisar - MPCB",Boisar
+site_271,"Chauhan Colony, Chandrapur - MPCB",Chandrapur
+site_295,"MIDC Khutala, Chandrapur - MPCB",Chandrapur
+site_5801,"Deopur, Dhule - MPCB",Dhule
+site_6082,"Kalu Nagar, Dombivli - MPCB",Dombivli
+site_6072,"Ashta Vinayak Nagar, Hingoli - MPCB",Hingoli
+site_5790,"Prabhat Colony, Jalgaon - MPCB",Jalgaon
+site_5791,"Old MIDC, Jalna - MPCB",Jalna
+site_5118,"Khadakpada, Kalyan - MPCB",Kalyan
+site_305,"Pimpleshwar Mandir, Kalyan - MPCB",Kalyan
+site_5768,"Shivaji University, Kolhapur - MPCB",Kolhapur
+site_5769,"Sinchan Bhavan, Kolhapur - MPCB",Kolhapur
+site_5780,"Sawe Wadi, Latur - MPCB",Latur
+site_5783,"Kamble Tarf Birwadi, Mahad - MPCB",Mahad
+site_5802,"Mahesh Nagar, Malegaon - MPCB",Malegaon
+site_5806,"Bhayandar West, Mira-Bhayandar - MPCB",Mira-Bhayandar
+site_5392,"Bandra Kurla Complex, Mumbai - IITM",Mumbai
+site_5810,"Bandra Kurla Complex, Mumbai - MPCB",Mumbai
+site_168,"Bandra, Mumbai - MPCB",Mumbai
+site_5400,"Borivali East, Mumbai - IITM",Mumbai
+site_5113,"Borivali East, Mumbai - MPCB",Mumbai
+site_5960,"Byculla, Mumbai - BMC",Mumbai
+site_5399,"Chakala-Andheri East, Mumbai - IITM",Mumbai
+site_5811,"Chembur, Mumbai - MPCB",Mumbai
+site_5107,"Chhatrapati Shivaji Intl. Airport (T2), Mumbai - MPCB",Mumbai
+site_5120,"Colaba, Mumbai - MPCB",Mumbai
+site_5396,"Deonar, Mumbai - IITM",Mumbai
+site_5964,"Ghatkopar, Mumbai - BMC",Mumbai
+site_5412,"Kandivali East, Mumbai - MPCB",Mumbai
+site_5962,"Kandivali West, Mumbai - BMC",Mumbai
+site_5814,"Kherwadi_Bandra East, Mumbai - MPCB",Mumbai
+site_5397,"Khindipada-Bhandup West, Mumbai - IITM",Mumbai
+site_5104,"Kurla, Mumbai - MPCB",Mumbai
+site_5102,"Malad West, Mumbai - IITM",Mumbai
+site_5402,"Malad West, Mumbai - IITM",Mumbai
+site_5394,"Mazgaon, Mumbai - IITM",Mumbai
+site_5807,"Mindspace-Malad West, Mumbai - MPCB",Mumbai
+site_5413,"Mulund West, Mumbai - MPCB",Mumbai
+site_5398,"Navy Nagar-Colaba, Mumbai - IITM",Mumbai
+site_5112,"Powai, Mumbai - MPCB",Mumbai
+site_5963,"Sewri, Mumbai - BMC",Mumbai
+site_5961,"Shivaji Nagar, Mumbai - BMC",Mumbai
+site_5403,"Siddharth Nagar-Worli, Mumbai - IITM",Mumbai
+site_5119,"Sion, Mumbai - MPCB",Mumbai
+site_5106,"Vile Parle West, Mumbai - MPCB",Mumbai
+site_5115,"Worli, Mumbai - MPCB",Mumbai
+site_5792,"Ambazari, Nagpur - MPCB",Nagpur
+site_5796,"Mahal, Nagpur - MPCB",Nagpur
+site_303,"Opp GPO Civil Lines, Nagpur - MPCB",Nagpur
+site_5793,"Ram Nagar, Nagpur - MPCB",Nagpur
+site_5795,"Sneh Nagar, Nanded - MPCB",Nanded
+site_304,"Gangapur Road, Nashik - MPCB",Nashik
+site_5782,"Hirawadi, Nashik - MPCB",Nashik
+site_5781,"MIDC Ambad, Nashik - MPCB",Nashik
+site_5779,"Pandav Nagari, Nashik - MPCB",Nashik
+site_261,"Airoli, Navi Mumbai - MPCB",Navi Mumbai
+site_5805,"Kopripada-Vashi, Navi Mumbai - MPCB",Navi Mumbai
+site_5114,"Mahape, Navi Mumbai - MPCB",Navi Mumbai
+site_5103,"Nerul, Navi Mumbai - MPCB",Navi Mumbai
+site_5815,"Sanpada, Navi Mumbai - MPCB",Navi Mumbai
+site_5401,"Sector-19A Nerul, Navi Mumbai - IITM",Navi Mumbai
+site_5799,"Sector-2E Kalamboli, Navi Mumbai - MPCB",Navi Mumbai
+site_5803,"Tondare-Taloja, Navi Mumbai - MPCB",Navi Mumbai
+site_5794,"Masoom Colony, Parbhani - MPCB",Parbhani
+site_5405,"Alandi, Pimpri-Chinchwad - IITM",Pimpri-Chinchwad
+site_5406,"Bhosari, Pimpri-Chinchwad - IITM",Pimpri-Chinchwad
+site_5988,"Bhumkar Nagar, Pimpri-Chinchwad - IITM",Pimpri-Chinchwad
+site_5763,"Gavalinagar, Pimpri Chinchwad - MPCB",Pimpri-Chinchwad
+site_5764,"Park Street Wakad, Pimpri Chinchwad - MPCB",Pimpri-Chinchwad
+site_5998,"Savta Mali Nagar, Pimpri-Chinchwad - IITM",Pimpri-Chinchwad
+site_5765,"Thergaon, Pimpri Chinchwad - MPCB",Pimpri-Chinchwad
+site_5408,"Transport Nagar-Nigdi, Pimpri-Chinchwad - IITM",Pimpri-Chinchwad
+site_6012,"Dhankawadi, Pune - IITM",Pune
+site_5407,"Hadapsar, Pune - IITM",Pune
+site_292,"Karve Road, Pune - MPCB",Pune
+site_5766,"Katraj Dairy, Pune - MPCB",Pune
+site_5410,"MIT-Kothrud, Pune - IITM",Pune
+site_5404,"Mhada Colony, Pune - IITM",Pune
+site_5996,"Panchawati_Pashan, Pune - IITM",Pune
+site_5409,"Revenue Colony-Shivajinagar, Pune - IITM",Pune
+site_5767,"Savitribai Phule Pune University, Pune - MPCB",Pune
+site_5774,"Vijay Nagar, Sangli - MPCB",Sangli
+site_6075,"Koyana Nagar, Satara - MPCB",Satara
+site_5777,"Dnyaneshwar Nagar, Solapur - MPCB",Solapur
+site_302,"Railway Lines, Solapur - MPCB (Formerly know as Solapur, Solapur - MPCB)",Solapur
+site_5776,"Ratandeep Housing Society, Solapur - MPCB",Solapur
+site_5797,"Kasarvadavali, Thane - MPCB",Thane
+site_5800,"Upvan Fort, Thane - MPCB",Thane
+site_5812,"Sidhi Vinayak Nagar, Ulhasnagar - MPCB",Ulhasnagar
+site_6083,"Vithalwadi, Ulhasnagar - MPCB",Ulhasnagar
+site_100437,"Golani Naka, Vasai-MPCB",Vasai
+site_100439,"Mulgaon, Vasai-MPCB",Vasai
+site_5808,"Bolinj, Virar - MPCB",Virar
+site_5592,"DM College of Science, Imphal - Manipur PCB",Imphal
+site_5591,"Manipur University, Imphal - Manipur PCB",Imphal
+site_5999,"15th Mile-Nongthymmai, Byrnihat -Meghalaya PCB",Byrnihat
+site_5593,"JN Stadium, Shillong - Meghalaya PCB",Shillong
+site_5131,"Lumpyngngad, Shillong - Meghalaya PCB",Shillong
+site_5346,"Sikulpuikawn, Aizawl - Mizoram PCB",Aizawl
+site_5375,"PWD Junction, Kohima - NPCB",Kohima
+site_5939,"Hakimapada, Angul - OSPCB",Angul
+site_5937,"Kalidaspur, Balasore - OSPCB",Balasore
+site_5938,"Forest Office, Barbil - OSPCB",Barbil
+site_5670,"Meher Colony, Baripada - OSPCB",Baripada
+site_5940,"Lingraj Mandir, Bhubaneswar - OSPCB",Bhubaneswar
+site_5943,"Patia, Bhubaneswar - OSPCB",Bhubaneswar
+site_5673,"Tata Township, Bileipada - OSPCB",Bileipada
+site_1410,"GM Office, Brajrajnagar - OSPCB",Brajrajnagar
+site_5942,"Ferro Chrome Colony, Byasanagar - OSPCB",Byasanagar
+site_5941,"CDA Area, Cuttack - OSPCB",Cuttack
+site_5671,"Jagamohanpur, Keonjhar - OSPCB",Keonjhar
+site_5674,"Dabuna, Nayagarh - OSPCB",Nayagarh
+site_100403,"Nua Sandhakuda, Paradeep - OSPCB",Paradeep
+site_5672,"Divisional Forest Office, Rairangpur - OSPCB",Rairangpur
+site_5687,"Fertilizer Township, Rourkela - OSPCB",Rourkela
+site_5675,"Raghunathpali, Rourkela - OSPCB",Rourkela
+site_5688,"Sector-2, Rourkela - OSPCB",Rourkela
+site_5676,"OMC Colony, Suakati - OSPCB",Suakati
+site_1408,"Talcher Coalfields,Talcher - OSPCB",Talcher
+site_5677,"Barsua Iron Ore Mines, Tensa - OSPCB",Tensa
+site_5423,"Jawahar Nagar, Puducherry - PPCC",Puducherry
+site_256,"Golden Temple, Amritsar - PPCB",Amritsar
+site_1549,"Hardev Nagar, Bathinda - PPCB",Bathinda
+site_1438,"Civil Line, Jalandhar - PPCB",Jalandhar
+site_1450,"Kalal Majra, Khanna - PPCB",Khanna
+site_253,"Punjab Agricultural University, Ludhiana - PPCB",Ludhiana
+site_255,"RIMT University, Mandi Gobindgarh - PPCB",Mandi Gobindgarh
+site_1437,"Model Town, Patiala - PPCB",Patiala
+site_1538,"Ratanpura, Rupnagar - Ambuja Cements",Rupnagar
+site_1392,"Civil Lines,  Ajmer - RSPCB",Ajmer
+site_1390,"Moti Doongri, Alwar - RSPCB",Alwar
+site_100389,"Vigyan Nagar, Alwar - RSPCB",Alwar
+site_5711,"Rati Talai, Banswara - RSPCB",Banswara
+site_5775,"Bamboliya, Baran - RSPCB",Baran
+site_5714,"Railway Colony, Barmer - RSPCB",Barmer
+site_5695,"Krishna Nagar, Bharatpur - RSPCB",Bharatpur
+site_5770,"Pratap Nagar, Bhilwara - RSPCB",Bhilwara
+site_1391,"RIICO Ind. Area III, Bhiwadi - RSPCB",Bhiwadi
+site_5982,"Vasundhara Nagar_UIT, Bhiwadi - RSPCB",Bhiwadi
+site_5696,"MM Ground, Bikaner - RSPCB",Bikaner
+site_5771,"New Colony, Bundi - RSPCB",Bundi
+site_5712,"Shastri Nagar, Chittorgarh - RSPCB",Chittorgarh
+site_5699,"Subash Chowk, Churu - RSPCB",Churu
+site_5713,"Khatikan Mohalla, Dausa - RSPCB",Dausa
+site_100435,"Shyopura, Deeg-RSPCB",Deeg
+site_5700,"Raja Ganj, Dholpur - RSPCB",Dholpur
+site_5850,"Bhoiwada, Dungarpur - RSPCB",Dungarpur
+site_5715,"Housing Board, Hanumangarh - RSPCB",Hanumangarh
+site_1393,"Adarsh Nagar, Jaipur - RSPCB",Jaipur
+site_5725,"Mansarovar Sector-12, Jaipur - RSPCB",Jaipur
+site_134,"Police Commissionerate, Jaipur - RSPCB",Jaipur
+site_5728,"RIICO Sitapura, Jaipur - RSPCB",Jaipur
+site_5727,"Sector-2 Murlipura, Jaipur - RSPCB",Jaipur
+site_1396,"Shastri Nagar, Jaipur - RSPCB",Jaipur
+site_5772,"Sadar Bazar, Jaisalmer - RSPCB",Jaisalmer
+site_5851,"Mudtra Sili, Jalore - RSPCB",Jalore
+site_5724,"Rajlaxmi Nagar, Jhalawar - RSPCB",Jhalawar
+site_5717,"Indra Nagar, Jhunjhunu - RSPCB",Jhunjhunu
+site_136,"Collectorate, Jodhpur - RSPCB",Jodhpur
+site_5726,"Digari Kalan, Jodhpur - RSPCB",Jodhpur
+site_5720,"Jhalamand, Jodhpur - RSPCB",Jodhpur
+site_5773,"Mandor, Jodhpur - RSPCB",Jodhpur
+site_5694,"Samrat Ashok Udhyan, Jodhpur - RSPCB",Jodhpur
+site_5723,"Satyawati Vihar, Karauli - RSPCB",Karauli
+site_6090,"New Anaj Mandi, Khairthal - RSPCB",Khairthal
+site_5707,"Dhanmandi, Kota - RSPCB",Kota
+site_5701,"Nayapura, Kota - RSPCB",Kota
+site_1394,"Shrinath Puram, Kota - RSPCB",Kota
+site_100430,"Govt ITI, Kotputli-RSPCB",Kotputli
+site_5778,"Karni Colony, Nagaur - RSPCB",Nagaur
+site_1395,"Indira Colony Vistar, Pali - RSPCB",Pali
+site_5721,"Pragati Nagar, Pratapgarh - RSPCB",Pratapgarh
+site_5718,"Dhoinda, Rajsamand - RSPCB",Rajsamand
+site_5716,"Sahu Nagar, Sawai Madhopur - RSPCB",Sawai Madhopur
+site_5722,"Radhakishan Pura, Sikar - RSPCB",Sikar
+site_5705,"Vedhaynath Colony, Sirohi - RSPCB",Sirohi
+site_5719,"Old City, Sri Ganganagar - RSPCB",Sri Ganganagar
+site_5702,"Shastri Nagar, Tonk - RSPCB",Tonk
+site_1397,"Ashok Nagar, Udaipur - RSPCB",Udaipur
+site_5590,"Zero Point GICI, Gangtok - SSPCB",Gangtok
+site_5606,"Keelapalur, Ariyalur - TNPCB",Ariyalur
+site_5605,"Crescent University, Chengalpattu - TNPCB",Chengalpattu
+site_293,"Alandur Bus Depot, Chennai - CPCB",Chennai
+site_5361,"Arumbakkam, Chennai - TNPCB",Chennai
+site_5618,"Gandhi Nagar_Ennore, Chennai - TNPCB",Chennai
+site_5365,"Kodungaiyur, Chennai - TNPCB",Chennai
+site_5092,"Manali Village, Chennai - TNPCB",Chennai
+site_306,"Manali, Chennai - CPCB",Chennai
+site_5363,"Perungudi, Chennai - TNPCB",Chennai
+site_5364,"Royapuram, Chennai - TNPCB",Chennai
+site_288,"Velachery Res. Area, Chennai - CPCB",Chennai
+site_5623,"PSG College of Arts and Science, Coimbatore - TNPCB",Coimbatore
+site_5094,"SIDCO Kurichi, Coimbatore - TNPCB",Coimbatore
+site_5621,"Kudikadu, Cuddalore - TNPCB",Cuddalore
+site_5611,"Semmandalam, Cuddalore - TNPCB",Cuddalore
+site_5608,"Mendonsa Colony, Dindigul - TNPCB",Dindigul
+site_5362,"Anthoni Pillai Nagar, Gummidipoondi - TNPCB",Gummidipoondi
+site_5612,"SIPCOT Phase-1, Hosur - TNPCB",Hosur
+site_5619,"Kilambi, Kanchipuram - TNPCB",Kanchipuram
+site_5627,"Kamadenu Nagar, Karur - TNPCB",Karur
+site_5614,"Uchapatti, Madurai - TNPCB",Madurai
+site_5616,"Velippalayam, Nagapattinam - TNPCB",Nagapattinam
+site_6032,"Ponnusamy Nagar, Namakkal - TNPCB",Namakkal
+site_5624,"Bombay Castel, Ooty - TNPCB",Ooty
+site_5626,"Bharathidasan University, Palkalaiperur - TNPCB",Palkalaiperur
+site_5997,"SIPCOT Industrial Park, Perundurai - TNPCB",Perundurai
+site_5978,"SIPCOT Nathampannai, Pudukottai - TNPCB",Pudukottai
+site_5625,"Chalai Bazaar, Ramanathapuram - TNPCB",Ramanathapuram
+site_5617,"VOC Nagar_SIPCOT, Ranipet - TNPCB",Ranipet
+site_5622,"Sona College of Technology, Salem - TNPCB",Salem
+site_5610,"Parisutham Nagar, Thanjavur - TNPCB",Thanjavur
+site_5367,"Meelavittan, Thoothukudi - TNPCB",Thoothukudi
+site_5630,"St Joseph College, Tiruchirappalli - TNPCB",Tiruchirappalli
+site_5609,"Municipal Corporation Office, Tirunelveli - TNPCB",Tirunelveli
+site_5607,"Kumaran College, Tirupur - TNPCB",Tirupur
+site_5615,"Vasanthapuram, Vellore - TNPCB",Vellore
+site_5979,"Collectorate Office, Virudhunagar - TNPCB",Virudhunagar
+site_199,"Bollaram Industrial Area, Hyderabad - TSPCB",Hyderabad
+site_262,"Central University, Hyderabad - TSPCB",Hyderabad
+site_5596,"ECIL Kapra, Hyderabad - TSPCB",Hyderabad
+site_251,"ICRISAT Patancheru, Hyderabad - TSPCB",Hyderabad
+site_275,"IDA Pashamylaram, Hyderabad - TSPCB",Hyderabad
+site_5597,"IITH Kandi, Hyderabad - TSPCB",Hyderabad
+site_5604,"Kokapet, Hyderabad - TSPCB",Hyderabad
+site_5599,"Kompally Municipal Office, Hyderabad - TSPCB",Hyderabad
+site_5600,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",Hyderabad
+site_5595,"New Malakpet, Hyderabad - TSPCB",Hyderabad
+site_5602,"Ramachandrapuram, Hyderabad - TSPCB",Hyderabad
+site_294,"Sanathnagar, Hyderabad - TSPCB",Hyderabad
+site_5598,"Somajiguda, Hyderabad - TSPCB",Hyderabad
+site_298,"Zoo Park, Hyderabad - TSPCB",Hyderabad
+site_5587,"Bardowali, Agartala - Tripura SPCB",Agartala
+site_5377,"Kunjaban, Agartala - Tripura SPCB",Agartala
+site_5464,"Manoharpur, Agra - UPPCB",Agra
+site_5482,"Rohta, Agra - UPPCB",Agra
+site_307,"Sanjay Palace, Agra - UPPCB",Agra
+site_5465,"Sector-3B Avas Vikas Colony, Agra - UPPCB",Agra
+site_5501,"Shahjahan Garden, Agra - UPPCB",Agra
+site_5463,"Shastripuram, Agra - UPPCB",Agra
+site_100406,"ATP Colony, Anpara - UPPCB",Anpara
+site_5585,"Sardar Patel Inter College, Baghpat - UPPCB",Baghpat
+site_100400,"Nagar Palika Parishad, Baraut - UPPCB",Baraut
+site_5628,"Civil Lines, Bareilly - UPPCB",Bareilly
+site_5601,"Rajendra Nagar, Bareilly - UPPCB",Bareilly
+site_1542,"Yamunapuram, Bulandshahr - UPPCB",Bulandshahr
+site_6096,"Dadupura, Fatehpur Sikri - UPPCB",Fatehpur Sikri
+site_5480,"Nagla Bhau, Firozabad - UPPCB",Firozabad
+site_5584,"Vibhab Nagar, Firozabad - UPPCB",Firozabad
+site_100402,"Rajanpur, Gajraula - UPPCB",Gajraula
+site_6088,"Govindpuram, Ghaziabad - UPPCB",Ghaziabad
+site_5082,"Indirapuram, Ghaziabad - UPPCB",Ghaziabad
+site_5083,"Loni, Ghaziabad - UPPCB",Ghaziabad
+site_100425,"New Tehsil-Loni, Ghaziabad-UPPCB",Ghaziabad
+site_5081,"Sanjay Nagar, Ghaziabad - UPPCB",Ghaziabad
+site_144,"Vasundhara, Ghaziabad - UPPCB",Ghaziabad
+site_6091,"Ved Vihar-Loni, Ghaziabad - UPPCB",Ghaziabad
+site_100401,"Wave City, Ghaziabad - UPPCB",Ghaziabad
+site_5472,"Madan Mohan Malaviya University of Technology, Gorakhpur - UPPCB",Gorakhpur
+site_100436,"Gaur Yamuna City, Greater Noida-UPPCB",Greater Noida
+site_100434,"Ghodi Bachheda, Greater Noida-UPPCB",Greater Noida
+site_5121,"Knowledge Park - V, Greater Noida - UPPCB",Greater Noida
+site_1541,"Knowledge Park-III, Greater Noida - UPPCB",Greater Noida
+site_100429,"Shiv Nadar University, Greater Noida-UPPCB",Greater Noida
+site_5023,"Anand Vihar, Hapur - UPPCB",Hapur
+site_5583,"Shivaji Nagar, Jhansi - UPPCB",Jhansi
+site_5500,"FTI Kidwai Nagar, Kanpur - UPPCB",Kanpur
+site_5416,"IITK, Kanpur - IITK",Kanpur
+site_5474,"NSI Kalyanpur, Kanpur - UPPCB",Kanpur
+site_276,"Nehru Nagar, Kanpur - UPPCB",Kanpur
+site_6089,"Prashant Garden, Khora - UPPCB",Khora
+site_5603,"Kalindi Kunj, Khurja - UPPCB",Khurja
+site_5460,"B R Ambedkar University, Lucknow - UPPCB",Lucknow
+site_5128,"Gomti Nagar, Lucknow - UPPCB",Lucknow
+site_272,"Kendriya Vidyalaya, Lucknow - CPCB",Lucknow
+site_5462,"Kukrail Picnic Spot-1, Lucknow - UPPCB",Lucknow
+site_277,"Lalbagh, Lucknow - CPCB",Lucknow
+site_297,"Talkatora District Industries Center, Lucknow - CPCB",Lucknow
+site_6094,"Pali Dungra, Mathura - UPPCB",Mathura
+site_5258,"Ganga Nagar, Meerut - UPPCB",Meerut
+site_5109,"Jai Bhim Nagar, Meerut - UPPCB",Meerut
+site_6093,"MIET College, Meerut - UPPCB",Meerut
+site_5257,"Pallavpuram Phase 2, Meerut - UPPCB",Meerut
+site_100431,"Sector-4C Shatabdi Nagar, Meerut-UPPCB",Meerut
+site_6092,"SRM University, Modinagar - UPPCB",Modinagar
+site_5554,"Buddhi Vihar, Moradabad - UPPCB",Moradabad
+site_5556,"Eco Herbal Park, Moradabad - UPPCB",Moradabad
+site_5537,"Employment Office, Moradabad - UPPCB",Moradabad
+site_5555,"Jigar Colony, Moradabad - UPPCB",Moradabad
+site_5620,"Kashiram Nagar, Moradabad - UPPCB",Moradabad
+site_1398,"Transport Nagar, Moradabad - UPPCB",Moradabad
+site_5613,"Transport Nagar, Moradabad - UPPCB",Moradabad
+site_100414,"Budhana Mod Khanjahanpur, Muzaffarnagar-UPPCB",Muzaffarnagar
+site_1550,"New Mandi, Muzaffarnagar - UPPCB",Muzaffarnagar
+site_5123,"Sector-1, Noida - UPPCB",Noida
+site_100427,"Sector-110, Noida-UPPCB",Noida
+site_5122,"Sector-116, Noida - UPPCB",Noida
+site_153,"Sector-125, Noida - UPPCB",Noida
+site_100428,"Sector-150, Noida-UPPCB",Noida
+site_100426,"Sector-39, Noida-UPPCB",Noida
+site_111,"Sector-62, Noida - IITM",Noida
+site_5461,"Jhunsi, Prayagraj - UPPCB",Prayagraj
+site_5459,"Motilal Nehru NIT, Prayagraj - UPPCB",Prayagraj
+site_5484,"Nagar Nigam, Prayagraj - UPPCB",Prayagraj
+site_100386,"Anand Nagar, Raebareli - UPPCB",Raebareli
+site_6069,"Indira Nagar, Raebareli - NTPC Unchahar",Raebareli
+site_100395,"New Tehsil, Shamli - UPPCB",Shamli
+site_273,"Ardhali Bazar, Varanasi - UPPCB",Varanasi
+site_5469,"Bhelupur, Varanasi - UPPCB",Varanasi
+site_5468,"IESD Banaras Hindu University, Varanasi - UPPCB",Varanasi
+site_5475,"Maldahiya, Varanasi - UPPCB",Varanasi
+site_100405,"Chhatikara, Vrindavan - UPPCB",Vrindavan
+site_5483,"Omex Eternity, Vrindavan - UPPCB",Vrindavan
+site_5594,"Doon University, Dehradun - UKPCB",Dehradun
+site_5704,"Govt. Girls Inter College, Kashipur - UKPCB",Kashipur
+site_5703,"Shivaji Nagar, Rishikesh - UKPCB",Rishikesh
+site_1418,"Asansol Court Area, Asansol - WBPCB",Asansol
+site_5985,"Evelyn Lodge, Asansol - WBPCB",Asansol
+site_5986,"Mahabir Colliery, Asansol - WBPCB",Asansol
+site_5995,"Trivenidevi Bhalotia College, Asansol - WBPCB",Asansol
+site_5959,"SVSPA Campus, Barrackpore - WBPCB",Barrackpore
+site_6008,"Mahishkapur Road_B-Zone, Durgapur - WBPCB",Durgapur
+site_5983,"PCBL Residential Complex, Durgapur - WBPCB",Durgapur
+site_299,"Womens College_City Center, Durgapur - WBPCB",Durgapur
+site_300,"Priyambada Housing Estate, Haldia - WBPCB",Haldia
+site_5101,"Belur Math, Howrah - WBPCB",Howrah
+site_5989,"Botanical Garden, Howrah - WBPCB",Howrah
+site_6009,"Dasnagar, Howrah - WBPCB",Howrah
+site_274,"Ghusuri, Howrah - WBPCB",Howrah
+site_1416,"Padmapukur, Howrah - WBPCB",Howrah
+site_5238,"Ballygunge, Kolkata - WBPCB",Kolkata
+site_5129,"Bidhannagar, Kolkata - WBPCB",Kolkata
+site_5110,"Fort William, Kolkata - WBPCB",Kolkata
+site_5111,"Jadavpur, Kolkata - WBPCB",Kolkata
+site_296,"Rabindra Bharati University, Kolkata - WBPCB",Kolkata
+site_5126,"Rabindra Sarobar, Kolkata - WBPCB",Kolkata
+site_309,"Victoria, Kolkata - WBPCB",Kolkata
+site_1419,"Ward-32 Bapupara, Siliguri - WBPCB",Siliguri
+site_1569,New Collectorate Baghpat,
+site_1405,Nishant Ganj Lucknow,
+site_257,PWD Grounds Vijayawada,
+DS1010001,US Embassy - New Delhi,New Delhi
+DS1010004,US Embassy - Mumbai,Mumbai
+DS1010002,US Embassy - Chennai,Chennai
+DS1010005,US Embassy - Hyderabad,Hyderabad
+DS1010003,US Embassy - Kolkata,Kolkata

@@ -1,0 +1,2431 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Air Quality Exposure Explorer | Mumbai & Pune</title>
+    <meta name="description"
+    content="Explore 2024 historical PM2.5 and PM10 air quality patterns across monitoring stations in Mumbai and Pune, India.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Plotly Charts -->
+    <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+
+        </head>
+
+    <body>
+   
+<!-- ============================= -->
+<!-- NAVIGATION BAR -->
+<!-- ============================= -->
+
+<header class="navbar">
+
+    <a href="#home" class="logo">
+        <span class="logo-icon">
+            <i data-lucide="wind"></i>
+        </span>
+
+        <span>
+            Air<span class="logo-highlight">Scope</span>
+        </span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#dataset" class="nav-link">Dataset</a>
+
+    </nav>
+
+    <a href="#dashboard" class="nav-button">
+        Explore Dashboard
+        <span>↗</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false">
+        <i data-lucide="menu"></i>
+    </button>
+
+</header>
+
+
+<!-- ============================= -->
+<!-- HERO SECTION -->
+<!-- ============================= -->
+
+<main>
+
+    <section class="hero" id="home">
+
+        <!-- HERO CONTENT -->
+        
+        <div class="hero-content">
+
+            <div class="hero-label">
+                <span class="status-dot"></span>
+                AIR QUALITY • DATA ANALYTICS • 2024
+            </div>
+
+            <h1>
+                Decode the air.
+                <span>Discover the patterns.</span>
+            </h1>
+
+            <p class="hero-description">
+                Go beyond the numbers. Explore a year of PM2.5 and PM10
+                measurements across Mumbai and Pune through data-driven
+                analysis of pollution trends, monitoring stations,
+                data quality and weather relationships.
+            </p>
+
+            <div class="hero-actions">
+
+                <a href="#dashboard" class="primary-button">
+                    Explore the Insights
+                    <span>→</span>
+                </a>
+
+                <a href="#about" class="secondary-button">
+                    Discover Our Approach
+                </a>
+
+            </div>
+
+            <div class="hero-note">
+                <i data-lucide="map-pin"></i>
+                Mumbai & Pune, Maharashtra, India
+                <span>•</span>
+                <i data-lucide="calendar-days"></i>
+                366 Days of Analysis
+            </div>
+
+        </div>
+
+        <!-- HERO ANALYTICS VISUAL -->
+
+        <div class="hero-visual">
+
+            <div class="visual-circle circle-one"></div>
+            <div class="visual-circle circle-two"></div>            
+            <div class="air-card">
+
+                <div class="air-card-header">
+                    <span>Inside the Data</span>
+                    <span class="live-indicator">2024 STUDY</span>
+                </div>
+
+                <div class="air-icon">
+                    <i data-lucide="chart-no-axes-combined"></i>
+                </div>
+
+                <h3>Two cities. Two pollutants. A year of insights.</h3>
+
+                <p>
+                    Uncover pollution patterns, assess measurement
+                    quality and explore the relationship between
+                    air quality and weather conditions.
+                </p>
+
+                <div class="air-card-footer">
+
+                    <span>
+                        <i data-lucide="map-pin"></i>
+                        2 Cities
+                    </span>
+
+                    <span>
+                        <i data-lucide="wind"></i>
+                        2 Pollutants
+                    </span>
+
+                    <span>
+                        <i data-lucide="calendar-days"></i>
+                        366 Days
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+        
+            <!-- ================================= -->
+            <!-- DATASET OVERVIEW SECTION -->
+            <!-- ================================= -->
+
+            <section class="dataset-section" id="dataset">
+
+                <div class="dataset-heading">
+
+                    <span class="section-label">THE DATA BEHIND THE INSIGHTS</span>
+
+                    <h2>
+                        Every insight begins
+                        <span>with reliable data.</span>
+                    </h2>
+
+                    <p>
+                        A year-long exploration of air quality across Mumbai
+                        and Pune, combining particulate matter measurements
+                        with historical weather observations.
+                    </p>
+
+                </div>
+
+                <!-- MAIN DATASET STATISTICS -->
+
+                <div class="dataset-stats-grid">
+
+                    <div class="dataset-stat-card">
+                        <div class="dataset-stat-icon">
+                            <i data-lucide="map-pinned"></i>
+                        </div>
+
+                        <h3 id="landingStationCount">--</h3>
+                        <p>Monitoring Stations</p>
+                        <span>Across two cities</span>
+                    </div>
+
+                    <div class="dataset-stat-card">
+                        <div class="dataset-stat-icon">
+                            <i data-lucide="wind"></i>
+                        </div>
+
+                        <h3 id="landingPollutantCount">--</h3>
+                        <p>Pollutants Analysed</p>
+                        <span>PM2.5 and PM10</span>
+                    </div>
+
+                    <div class="dataset-stat-card">
+                        <div class="dataset-stat-icon">
+                            <i data-lucide="calendar-days"></i>
+                        </div>
+
+                        <h3 id="landingStudyDays">--</h3>
+                        <p>Study Days</p>
+                        <span>January – December 2024</span>
+                    </div>
+
+                    <div class="dataset-stat-card">
+                        <div class="dataset-stat-icon">
+                            <i data-lucide="database"></i>
+                        </div>
+
+                        <h3 id="landingRecordCount">--</h3>
+                        <p>Observed Records</p>
+                        <span>22,837 valid + 5 flagged</span>
+                    </div>
+
+                </div>
+
+                <!-- DATA QUALITY SNAPSHOT -->
+
+                <div class="dataset-quality">
+
+                    <div class="dataset-quality-heading">
+                        <div>
+                            <span class="section-label">DATA QUALITY SNAPSHOT</span>
+                            <h3>Understanding the records</h3>
+                            <p>
+                                A transparent breakdown of the prepared
+                                air-quality dataset.
+                            </p>
+                        </div>
+
+                        <div class="quality-badge">
+                            <i data-lucide="shield-check"></i>
+                            Validated dataset
+                        </div>
+                    </div>
+
+                    <div class="quality-grid">
+
+                        <div class="quality-item">
+                            <span class="quality-number">22,837</span>
+                            <span class="quality-title">Valid observations</span>
+                            <span class="quality-description">
+                                Records passing validation checks
+                            </span>
+                        </div>
+
+                        <div class="quality-item">
+                            <span class="quality-number">5</span>
+                            <span class="quality-title">Flagged observations</span>
+                            <span class="quality-description">
+                                Records identified with validation issues
+                            </span>
+                        </div>
+
+                        <div class="quality-item">
+                            <span class="quality-number">2,220</span>
+                            <span class="quality-title">Missing records</span>
+                            <span class="quality-description">
+                                Expected dates without measurements
+                            </span>
+                        </div>
+
+                    </div>
+
+                    <p class="quality-note">
+                        The 25,062 prepared records consist of 22,842 observed
+                        records (22,837 valid and 5 flagged) and 2,220
+                        explicitly represented missing records. Missing
+                        measurements are not replaced with invented values.
+                    </p>
+
+                </div>
+
+                <!-- DATA SOURCES -->
+
+                <div class="dataset-sources">
+
+                    <div class="dataset-source-heading">
+                        <span class="section-label">DATA SOURCES</span>
+
+                        <h3>Two datasets. One analytical perspective.</h3>
+
+                        <p>
+                            Air quality and historical weather information
+                            are brought together to explore environmental patterns.
+                        </p>
+                    </div>
+
+                    <div class="source-grid">
+
+                        <article class="source-card">
+
+                            <div class="source-icon">
+                                <i data-lucide="activity"></i>
+                            </div>
+
+                            <span class="source-tag">PRIMARY DATA</span>
+
+                            <h4>Air Quality Measurements</h4>
+
+                            <p>
+                                Historical PM2.5 and PM10 measurements
+                                collected from monitoring stations across
+                                Mumbai and Pune.
+                            </p>
+
+                            <div class="source-details">
+                                <span><i data-lucide="database"></i> XKDR Air Quality API</span>
+                                <span><i data-lucide="calendar"></i> January – December 2024</span>
+                            </div>
+
+                        </article>
+
+                        <article class="source-card">
+
+                            <div class="source-icon">
+                                <i data-lucide="cloud-sun"></i>
+                            </div>
+
+                            <span class="source-tag">SUPPLEMENTARY DATA</span>
+
+                            <h4>Historical Weather Observations</h4>
+
+                            <p>
+                                Daily temperature, precipitation, humidity,
+                                wind speed and cloud cover observations for
+                                Mumbai and Pune.
+                            </p>
+
+                            <div class="source-details">
+                                <span><i data-lucide="cloud"></i> Open-Meteo Historical API</span>
+                                <span><i data-lucide="database"></i> 732 city-date observations</span>
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <div class="data-period">
+                    <i data-lucide="info"></i>
+                    Study period: 1 January – 31 December 2024.
+                    Weather observations represent city-level conditions,
+                    not individual monitoring station measurements.
+                </div>
+
+            </section>
+        
+           
+<!-- ================================= -->
+<!-- ABOUT SECTION -->
+<!-- ================================= -->
+
+<section class="about-section" id="about">
+
+    <!-- LEFT: PROJECT INTRODUCTION -->
+
+    <div class="about-content">
+
+        <span class="section-label">
+            THE STORY BEHIND AIRSCOPE
+        </span>
+
+        <h2>
+            Turning environmental data
+            <span>into insights that matter.</span>
+        </h2>
+
+        <p>
+            AirScope is an environmental data analytics project
+            designed to explore historical air pollution patterns
+            across Mumbai and Pune.
+        </p>
+
+        <p>
+            By combining PM2.5 and PM10 measurements with historical
+            weather observations, the project investigates pollution
+            trends, station-level differences, data completeness and
+            relationships between air quality and weather conditions.
+        </p>
+
+        <div class="about-context">
+
+            <div>
+                <i data-lucide="map-pin"></i>
+                <strong>2 Cities</strong>
+            </div>
+
+            <span class="context-divider"></span>
+
+            <div>
+                <i data-lucide="wind"></i>
+                <strong>2 Pollutants</strong>
+            </div>
+
+            <span class="context-divider"></span>
+
+            <div>
+                <i data-lucide="calendar-days"></i>
+                <strong>366 Days</strong>
+            </div>
+
+            <span class="context-divider"></span>
+
+            <strong>2024</strong>
+
+        </div>
+
+    </div>
+
+
+    <!-- RIGHT: AIRSCOPE ANALYTICAL APPROACH -->
+
+    <div class="about-visual">
+
+        <div class="approach-header">
+
+            <div>
+                <span>OUR ANALYTICAL WORKFLOW</span>
+                <h3>The AirScope Approach</h3>
+            </div>
+
+            <div class="approach-header-icon">
+                <i data-lucide="workflow"></i>
+            </div>
+
+        </div>
+
+
+        <div class="approach-steps">
+
+            <!-- STEP 1 -->
+
+            <article class="approach-step">
+
+                <div class="step-number">01</div>
+
+                <div class="step-icon">
+                    <i data-lucide="database"></i>
+                </div>
+
+                <div class="step-content">
+
+                    <span>COLLECT</span>
+
+                    <h4>Gather Environmental Data</h4>
+
+                    <p>
+                        Bring together historical air-quality
+                        measurements and weather observations.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- STEP 2 -->
+
+            <article class="approach-step">
+
+                <div class="step-number">02</div>
+
+                <div class="step-icon">
+                    <i data-lucide="chart-no-axes-combined"></i>
+                </div>
+
+                <div class="step-content">
+
+                    <span>ANALYSE</span>
+
+                    <h4>Validate and Investigate</h4>
+
+                    <p>
+                        Examine data quality, pollution trends,
+                        station differences and weather relationships.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- STEP 3 -->
+
+            <article class="approach-step">
+
+                <div class="step-number">03</div>
+
+                <div class="step-icon">
+                    <i data-lucide="lightbulb"></i>
+                </div>
+
+                <div class="step-content">
+
+                    <span>DISCOVER</span>
+
+                    <h4>Reveal Meaningful Insights</h4>
+
+                    <p>
+                        Transform prepared datasets into interactive
+                        visualizations and evidence-based observations.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+            <!-- ================================= -->
+            <!-- FEATURES SECTION -->
+            <!-- ================================= -->
+
+            <section class="features-section" id="features">
+
+                <div class="features-heading">
+
+                    <span class="section-label">EXPLORE THE ANALYTICS</span>
+
+                    <h2>
+                        More than measurements.
+                        <span>Insights that matter.</span>
+                    </h2>
+
+                    <p>
+                        Explore air quality from different analytical
+                        perspectives — from pollution trends and station
+                        comparisons to data quality and weather relationships.
+                    </p>
+
+                </div>
+
+                <div class="features-grid">
+
+                    <!-- FEATURE 1 -->
+
+                    <article class="feature-card">
+
+                        <div class="feature-card-top">
+                            <div class="feature-icon">
+                                <i data-lucide="chart-no-axes-combined"></i>
+                            </div>
+                            <span class="feature-number">01</span>
+                        </div>
+
+                        <h3>Pollution Trends</h3>
+
+                        <p>
+                            Track daily and monthly PM2.5 and PM10
+                            concentration patterns to understand how
+                            pollution levels change over time.
+                        </p>
+
+                        <div class="feature-tags">
+                            <span>Daily Analysis</span>
+                            <span>Monthly Trends</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- FEATURE 2 -->
+
+                    <article class="feature-card">
+
+                        <div class="feature-card-top">
+                            <div class="feature-icon">
+                                <i data-lucide="map-pinned"></i>
+                            </div>
+                            <span class="feature-number">02</span>
+                        </div>
+
+                        <h3>Station Analysis</h3>
+
+                        <p>
+                            Compare pollutant concentrations across
+                            monitoring stations and identify differences
+                            between locations in Mumbai and Pune.
+                        </p>
+
+                        <div class="feature-tags">
+                            <span>Station Comparison</span>
+                            <span>City Analysis</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- FEATURE 3 -->
+
+                    <article class="feature-card">
+
+                        <div class="feature-card-top">
+                            <div class="feature-icon">
+                                <i data-lucide="shield-check"></i>
+                            </div>
+                            <span class="feature-number">03</span>
+                        </div>
+
+                        <h3>Data Quality Assessment</h3>
+
+                        <p>
+                            Examine valid, flagged and missing records
+                            to understand data completeness and the
+                            reliability of the prepared dataset.
+                        </p>
+
+                        <div class="feature-tags">
+                            <span>Validation</span>
+                            <span>Completeness</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- FEATURE 4 -->
+
+                    <article class="feature-card">
+
+                        <div class="feature-card-top">
+                            <div class="feature-icon">
+                                <i data-lucide="database"></i>
+                            </div>
+                            <span class="feature-number">04</span>
+                        </div>
+
+                        <h3>Interactive Dataset Explorer</h3>
+
+                        <p>
+                            Search and explore individual records using
+                            station, city, pollutant, status and date
+                            filters, with sorting and pagination.
+                        </p>
+
+                        <div class="feature-tags">
+                            <span>Record Search</span>
+                            <span>Custom Filters</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- FEATURE 5 -->
+
+                    <article class="feature-card">
+
+                        <div class="feature-card-top">
+                            <div class="feature-icon">
+                                <i data-lucide="gauge"></i>
+                            </div>
+                            <span class="feature-number">05</span>
+                        </div>
+
+                        <h3>Threshold Exceedance</h3>
+
+                        <p>
+                            Evaluate how frequently PM2.5 and PM10
+                            measurements exceed their configured
+                            24-hour reference thresholds.
+                        </p>
+
+                        <div class="feature-tags">
+                            <span>PM2.5 & PM10</span>
+                            <span>Exceedance Analysis</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- FEATURE 6 -->
+
+                    <article class="feature-card">
+
+                        <div class="feature-card-top">
+                            <div class="feature-icon">
+                                <i data-lucide="cloud-sun"></i>
+                            </div>
+                            <span class="feature-number">06</span>
+                        </div>
+
+                        <h3>Weather Correlation</h3>
+
+                        <p>
+                            Explore statistical relationships between
+                            particulate matter and weather variables
+                            such as humidity, rainfall and wind speed.
+                        </p>
+
+                        <div class="feature-tags">
+                            <span>Weather Integration</span>
+                            <span>Pearson Correlation</span>
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <div class="features-footer">
+
+                    <div class="features-footer-icon">
+                        <i data-lucide="lightbulb"></i>
+                    </div>
+
+                    <p>
+                        From raw measurements to meaningful discoveries —
+                        explore the complete analytical journey with AirScope.
+                    </p>
+
+                </div>
+
+            </section>
+
+        
+        <!-- ================================= -->
+        <!-- FINAL DASHBOARD CTA SECTION -->
+        <!-- ================================= -->
+
+        <section class="dashboard-cta" id="dashboard">
+
+            <div class="cta-content">
+
+                <span class="section-label">YOUR NEXT DISCOVERY STARTS HERE</span>
+
+                <h2>
+                    The data is ready.
+                    <span>The insights are waiting.</span>
+                </h2>
+
+                <p class="cta-description">
+                    Explore a year of air quality patterns across Mumbai
+                    and Pune. Discover pollution trends, compare monitoring
+                    stations and investigate how weather conditions relate
+                    to particulate matter.
+                </p>
+
+                <div class="cta-actions">
+
+                    <button class="primary-button" id="openDashboard">
+                        Explore Interactive Dashboard
+                        <i data-lucide="arrow-right"></i>
+                    </button>
+
+                    <span class="cta-support">
+                        <i data-lucide="database"></i>
+                        Historical data · January – December 2024
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- ANALYTICS PREVIEW -->
+
+            <div class="cta-visual">
+
+                <div class="cta-visual-header">
+                    <div>
+                        <span class="cta-overline">AIRSCOPE ANALYTICS</span>
+                        <h3>Explore the bigger picture</h3>
+                    </div>
+
+                    <div class="cta-visual-icon">
+                        <i data-lucide="activity"></i>
+                    </div>
+                </div>
+
+
+                <div class="cta-insight">
+
+                    <div class="cta-insight-icon">
+                        <i data-lucide="chart-line"></i>
+                    </div>
+
+                    <div>
+                        <strong>Pollution Patterns</strong>
+                        <span>Understand changes over time</span>
+                    </div>
+
+                    <i data-lucide="arrow-up-right" class="cta-arrow"></i>
+
+                </div>
+
+
+                <div class="cta-insight">
+
+                    <div class="cta-insight-icon">
+                        <i data-lucide="map-pinned"></i>
+                    </div>
+
+                    <div>
+                        <strong>City & Station Comparisons</strong>
+                        <span>Explore differences across locations</span>
+                    </div>
+
+                    <i data-lucide="arrow-up-right" class="cta-arrow"></i>
+
+                </div>
+
+
+                <div class="cta-insight">
+
+                    <div class="cta-insight-icon">
+                        <i data-lucide="cloud-sun"></i>
+                    </div>
+
+                    <div>
+                        <strong>Weather Relationships</strong>
+                        <span>Investigate environmental associations</span>
+                    </div>
+
+                    <i data-lucide="arrow-up-right" class="cta-arrow"></i>
+
+                </div>
+
+
+                <div class="cta-visual-footer">
+                    <i data-lucide="check-circle-2"></i>
+                    <span>Interactive environmental data exploration</span>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+<!-- ================================= -->
+<!-- DASHBOARD WITH SIDEBAR -->
+<!-- ================================= -->
+
+<section class="dashboard-layout" id="dashboardPanel">
+
+    
+    <aside class="dashboard-sidebar" id="dashboardSidebar">
+
+        <div class="sidebar-brand">
+            <span class="brand-icon">
+                <i data-lucide="wind"></i>
+            </span>
+            <strong>AirScope</strong>
+        </div>
+
+        <p class="sidebar-label">MAIN MENU</p>
+
+        <nav class="dashboard-menu">
+
+            <button class="sidebar-link active" data-page="overview" title="Overview">
+                <i data-lucide="layout-dashboard"></i>
+                <span>Overview</span>
+            </button>
+
+            <button class="sidebar-link" data-page="trends" title="Pollution Trends">
+                <i data-lucide="chart-no-axes-combined"></i>
+                <span>Pollution Trends</span>
+            </button>
+
+            <button class="sidebar-link" data-page="stations" title="Station Analysis">
+                <i data-lucide="map-pin"></i>
+                <span>Station Analysis</span>
+            </button>
+
+            <button class="sidebar-link" data-page="quality" title="Data Quality">
+                <i data-lucide="shield-check"></i>
+                <span>Data Quality</span>
+            </button>
+
+            <button class="sidebar-link" data-page="weather" title="Weather Analysis">
+                <i data-lucide="cloud-sun"></i>
+                <span>Weather Analysis</span>
+            </button>
+
+            <button class="sidebar-link" data-page="dataset" title="Dataset Explorer">
+                <i data-lucide="database"></i>
+                <span>Dataset Explorer</span>
+            </button>
+
+        </nav>        
+        <div class="sidebar-divider"></div>
+
+        <div class="sidebar-project-section">
+
+            <p class="sidebar-project-label">PROJECT OVERVIEW</p>
+
+            <div class="sidebar-project-title">
+                AirScope
+            </div>
+
+            <p class="sidebar-project-description">
+                Urban Air Quality & Exposure Analytics
+            </p>
+
+            <div class="sidebar-project-details">
+
+                <div class="sidebar-project-info">
+                    <i data-lucide="map-pin"></i>
+                    <div>
+                        <span class="project-detail-label">STUDY REGION</span>
+                        <span class="project-detail-value">Pune & Mumbai</span>
+                        <span class="project-detail-subtext">Maharashtra, India</span>
+                    </div>
+                </div>
+
+                <div class="sidebar-project-info">
+                    <i data-lucide="calendar-days"></i>
+                    <div>
+                        <span class="project-detail-label">STUDY PERIOD</span>
+                        <span class="project-detail-value">January – December 2024</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <button class="sidebar-home" id="backHome">
+            <i data-lucide="arrow-left"></i>
+            <span>Back to Home</span>
+        </button>
+
+    </aside>
+    <div class="dashboard-main">
+
+        <header class="dashboard-topbar">
+
+            <button id="sidebarToggle"
+                class="sidebar-toggle"
+                aria-label="Toggle sidebar">
+                <i data-lucide="panel-left"></i>
+            </button>
+            <div>
+                <h2 id="dashboardPageTitle">Overview</h2>
+                <p class="topbar-location">
+                <i data-lucide="map-pin"></i>
+                AIR QUALITY INTELLIGENCE · PUNE & MUMBAI, INDIA
+            </p>
+            </div>
+
+            <span class="historical-tag">
+                HISTORICAL DATA
+            </span>
+
+        </header>
+
+
+        <div class="dashboard-content">            
+        <div class="dashboard-page active" id="page-overview">
+
+            <div class="overview-heading">
+                <div>
+                    <span class="section-label">ANALYTICS OVERVIEW</span>
+                    <h3>Air Quality Dashboard</h3>
+                    <p>
+                        Monitor historical air pollution patterns across Mumbai and Pune.
+                    </p>
+                </div>
+
+                <span class="historical-tag">JAN – DEC 2024</span>
+            </div>
+
+            <!-- SUMMARY CARDS -->
+
+            <div class="dashboard-stats">
+
+                <div class="dashboard-stat-card">
+                    <div class="dashboard-stat-top">
+                        <span>Total Records</span>
+                        <span class="stat-icon">
+                        <i data-lucide="bar-chart-3"></i>
+                    </span>
+                    </div>
+                    <h2 id="overviewTotalRecords">--</h2>
+                    <p id="overviewRecordsDescription">Observed daily records</p>
+                </div>
+
+                <div class="dashboard-stat-card">
+                    <div class="dashboard-stat-top">
+                        <span>Monitoring Stations</span>
+                        <span class="stat-icon">
+                        <i data-lucide="map-pin"></i>
+                    </span>
+                    </div>
+                    <h2 id="overviewStationCount">--</h2>
+                    <p id="overviewStationDescription">Stations across Mumbai and Pune</p>
+                </div>               
+               <div class="dashboard-stat-card">
+                <div class="dashboard-stat-top">
+                    <span>Pollutants Monitored</span>
+                    <span class="stat-icon orange">
+                        <i data-lucide="cloud-fog"></i>
+                    </span>
+                </div>
+
+                <h2 id="overviewPollutantCount">--</h2>
+
+                <div class="pollutant-indicators">
+                    <span class="pollutant-badge pm25" id="overviewPM25Badge">
+                        <span class="pollutant-dot"></span>
+                        PM2.5
+                    </span>
+
+                    <span class="pollutant-badge pm10" id="overviewPM10Badge">
+                        <span class="pollutant-dot"></span>
+                        PM10
+                    </span>
+                </div>
+            </div>
+                    
+                <div class="dashboard-stat-card">
+                    <div class="dashboard-stat-top">
+                        <span>Study Duration</span>
+                        <span class="stat-icon">
+                        <i data-lucide="calendar-days"></i>
+                    </span>
+                    </div>
+                    <h2 id="overviewStudyDays">--</h2>
+                    <p id="overviewStudyDescription">Calendar days in 2024</p>
+                </div>
+
+            </div>
+
+            <!-- FILTERS -->
+
+            <div class="dashboard-filter-card">
+
+                <div class="filter-heading">
+                    <div>
+                        <h3>Explore measurements</h3>
+                        <p>Choose filters to customize your analysis.</p>
+                    </div>
+                    <span class="stat-icon">
+                    <i data-lucide="sliders-horizontal"></i>
+                </span>
+                </div>
+
+                <div class="filter-controls">  
+                <div class="filter-group">
+                <label for="cityFilter">
+                    <i data-lucide="map-pin"></i>
+                    City
+                </label>
+                <select id="cityFilter">
+                    <option value="All">All Cities</option>
+                    <option value="Mumbai">Mumbai</option>
+                    <option value="Pune">Pune</option>
+                </select>
+            </div>                  
+                <div class="filter-group">
+                    <label for="pollutantFilter">
+                        <i data-lucide="cloud-fog"></i>
+                        Pollutant
+                    </label>
+                    <select id="pollutantFilter">
+                        <option value="All">All Pollutants</option>
+                        <option value="PM2.5">PM2.5</option>
+                        <option value="PM10">PM10</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                <label for="stationSelectButton">
+                    <i data-lucide="map-pin"></i>
+                    Monitoring Station
+                </label>
+
+                <div class="station-multiselect" id="stationFilter">
+
+                    <button
+                        type="button"
+                        class="station-select-button"
+                        id="stationSelectButton"
+                        aria-expanded="false"
+                        aria-controls="stationOptions"
+                    >
+                        <span id="stationSelectLabel">All Stations</span>
+                        <i data-lucide="chevron-down"></i>
+                    </button>
+
+                    <div
+                        class="station-options"
+                        id="stationOptions"
+                        hidden
+                    >
+                        <label class="station-option station-all-option">
+                            <input type="checkbox" id="selectAllStations" checked>
+                            <span>All Stations</span>
+                        </label>
+
+                        <div id="stationCheckboxList"></div>
+                    </div>
+
+                </div>
+            </div>
+
+                <div class="filter-group">
+                    <label for="startDate">
+                        <i data-lucide="calendar-days"></i>
+                        Start Date
+                    </label>
+                    <input
+                        type="date"
+                        id="startDate"
+                        value="2024-01-01"
+                        min="2024-01-01"
+                        max="2024-12-31"
+                    >
+                </div>
+
+                <div class="filter-group">
+                    <label for="endDate">
+                        <i data-lucide="calendar-check"></i>
+                        End Date
+                    </label>
+                    <input
+                        type="date"
+                        id="endDate"
+                        value="2024-12-31"
+                        min="2024-01-01"
+                        max="2024-12-31"
+                    >
+                </div>
+                    <button class="filter-reset" id="resetFilters">
+                        Reset Filters
+                    </button>
+
+                </div>
+
+            </div>
+                            
+                <!-- CHARTS -->
+
+                <div class="overview-charts">
+
+                    <!-- POLLUTION TREND CHART -->
+                    <div class="dashboard-chart-card chart-large">
+
+                        <div class="chart-card-heading">
+                            <div>
+                                <h3>
+                                    <i data-lucide="chart-no-axes-combined"></i>
+                                    Pollution Trend Analysis
+                                </h3>
+                                <p>Daily concentration trends; full-year view uses a 7-day rolling average.</p>
+                            </div>
+
+                            <span class="chart-icon orange">
+                                <i data-lucide="activity"></i>
+                            </span>
+                        </div>
+
+                        <div id="overviewTrendChart" class="chart-container">
+                            <p class="chart-placeholder">
+                                Your interactive pollution trend chart will appear here.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <!-- STATION COMPARISON CHART -->
+                    <div class="dashboard-chart-card">
+
+                        <div class="chart-card-heading">
+                            <div>
+                                <h3>
+                                    <i data-lucide="map-pinned"></i>
+                                    Station Comparison
+                                </h3>
+                                <p>Average concentration by monitoring station</p>
+                            </div>
+
+                            <span class="chart-icon teal">
+                                <i data-lucide="map-pin"></i>
+                            </span>
+                        </div>
+
+                        <div id="overviewStationChart" class="chart-container">
+                            <p class="chart-placeholder">
+                                Your station comparison chart will appear here.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            <p class="data-disclaimer">
+                Data source: XKDR Air Quality API · Historical daily averages ·
+                Concentrations are measured in µg/m³.
+                This dashboard does not represent real-time AQI.
+            </p>
+
+        </div>            
+                <!-- POLLUTION TRENDS PAGE -->
+
+                <div class="dashboard-page" id="page-trends">
+
+                    <!-- PAGE HEADING -->
+                    <div class="overview-heading">
+                        <div>
+                            <span class="section-label">AIR QUALITY ANALYTICS</span>
+                            <h3>Explore Pollution Trends</h3>
+                            <p>
+                                Understand monthly, daily and seasonal PM2.5 and PM10
+                                concentration patterns across 2024.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- MONTHLY POLLUTION TREND -->
+                    <div class="dashboard-chart-card chart-large trends-chart-card">
+
+                        <div class="chart-card-heading">
+                            <div>
+                                <h3>
+                                    <i data-lucide="chart-no-axes-combined"></i>
+                                    Monthly Pollution Trends
+                                </h3>
+                                <p>Monthly average concentration throughout 2024</p>
+                            </div>
+
+                            <span class="chart-icon orange">
+                                <i data-lucide="trending-up"></i>
+                            </span>
+                        </div>
+
+                        <div id="monthlyTrendChart" class="chart-container">
+                            <p class="chart-placeholder">
+                                Monthly pollution chart will appear here.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <!-- DAILY AND SEASONAL CHARTS -->
+                    <div class="overview-charts trends-secondary-charts">
+
+                        <!-- DAILY POLLUTION -->
+                        <div class="dashboard-chart-card">
+
+                            <div class="chart-card-heading">
+                                <div>
+                                    <h3>
+                                        <i data-lucide="activity"></i>
+                                        Daily Pollution Patterns
+                                    </h3>
+                                    <p>Daily average concentration over the selected period</p>
+                                </div>
+
+                                <span class="chart-icon teal">
+                                    <i data-lucide="calendar-days"></i>
+                                </span>
+                            </div>
+
+                            <div id="dailyTrendChart" class="chart-container">
+                                <p class="chart-placeholder">
+                                    Daily pollution chart will appear here.
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <!-- SEASONAL COMPARISON -->
+                        <div class="dashboard-chart-card">
+
+                            <div class="chart-card-heading">
+                                <div>
+                                    <h3>
+                                        <i data-lucide="cloud-sun"></i>
+                                        Seasonal Comparison
+                                    </h3>
+                                    <p>Average concentration across four seasons</p>
+                                </div>
+
+                                <span class="chart-icon orange">
+                                    <i data-lucide="sun"></i>
+                                </span>
+                            </div>
+
+                            <div id="seasonalTrendChart" class="chart-container">
+                                <p class="chart-placeholder">
+                                    Seasonal comparison chart will appear here.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+                
+                <!-- THRESHOLD EXCEEDANCE ANALYSIS -->
+                <div class="dashboard-chart-card threshold-chart-card">
+
+                    <div class="chart-card-heading">
+                        <div>
+                            <h4>Monthly Threshold Exceedance Analysis</h4>
+                            <p>
+                                Percentage of valid daily observations exceeding
+                                the defined 24-hour concentration thresholds.
+                            </p>
+                        </div>
+                        <i data-lucide="alert-triangle"></i>
+                    </div>
+
+                    <div id="thresholdExceedanceChart" class="chart-container">
+                        Loading threshold exceedance chart...
+                    </div>
+
+                    <div class="threshold-information">
+                        <div>
+                            <strong>PM2.5</strong>
+                            <span>60 µg/m³</span>
+                        </div>
+                        <div>
+                            <strong>PM10</strong>
+                            <span>100 µg/m³</span>
+                        </div>
+                        <p>
+                            Threshold comparisons are exploratory. They include
+                            valid daily aggregates, including records with fewer
+                            than 24 hourly readings, and do not represent formal
+                            regulatory compliance assessments.
+                        </p>
+                    </div>
+
+                </div>
+                    <!-- DATA SOURCE DISCLAIMER -->
+                <p class="data-disclaimer trends-disclaimer">
+                Data source: XKDR Air Quality API · Historical daily aggregates ·
+                Concentrations are measured in µg/m³.
+                Seasonal categories follow the project's defined 2024 periods.
+                This dashboard does not represent real-time AQI.
+            </p>
+                </div>                        
+            <!-- STATION ANALYSIS -->
+            <div class="dashboard-page" id="page-stations">
+
+                <div class="overview-heading">
+                    <div>
+                        <span class="section-label">LOCATION ANALYTICS</span>
+                        <h3>Explore Monitoring Stations</h3>
+                        <p>
+                            Compare average PM2.5 and PM10 concentrations
+                            across monitoring stations during 2024.
+                        </p>
+                   
+                        <!-- STATION SUMMARY CARDS -->
+                <div class="station-summary-grid">
+
+                    <div class="station-summary-card">
+                        <div class="station-summary-icon">
+                            <i data-lucide="map-pinned"></i>
+                        </div>
+                        <div>
+                            <p>Monitoring Stations</p>
+                            <h3 id="stationSummaryCount">37</h3>
+                        </div>
+                    </div>
+
+                    <div class="station-summary-card">
+                        <div class="station-summary-icon">
+                            <i data-lucide="layers"></i>
+                        </div>
+                        <div>
+                            <p>Station-Pollutant Records</p>
+                            <h3 id="stationCombinationCount">73</h3>
+                        </div>
+                    </div>
+
+                    <div class="station-summary-card">
+                        <div class="station-summary-icon">
+                            <i data-lucide="wind"></i>
+                        </div>
+                        <div>
+                            <p>Pollutants Monitored</p>
+                            <h3 id="stationPollutantCount">2</h3>
+                        </div>
+                    </div>
+
+                    <div class="station-summary-card">
+                        <div class="station-summary-icon">
+                            <i data-lucide="calendar-days"></i>
+                        </div>
+                        <div>
+                            <p>Study Period</p>
+                            <h3 id="stationStudyPeriod">2024</h3>
+                        </div>
+                    </div>
+
+                </div>
+                    </div>
+                </div>
+
+                <!-- STATION COMPARISON -->
+                <div class="dashboard-chart-card chart-large">
+                    <div class="chart-card-heading">
+                        <div>
+                            <h4>Station-wise Pollution Comparison</h4>
+                            <p>Average pollutant concentration across monitoring stations</p>
+                        </div>
+                    </div>
+
+                    <div id="stationComparisonChart" class="chart-container">
+                        Loading station comparison...
+                    </div>
+                </div>
+
+                <!-- TOP STATIONS -->
+                <div class="dashboard-chart-card chart-large">
+                    <div class="chart-card-heading">
+                        <div>
+                            <h4>Highest Average Pollution Stations</h4>
+                            <p>Top 10 stations ranked by average concentration</p>
+                        </div>
+                    </div>
+
+                    <div id="stationRankingChart" class="chart-container">
+                        Loading station rankings...
+                    </div>
+                </div>
+
+                <!-- STATION DETAILS -->
+                <div class="dashboard-chart-card">
+                    <div class="chart-card-heading">
+                        <div>
+                            <h4>Station-level Details</h4>
+                            <p>Average, minimum and maximum recorded concentrations</p>
+                        </div>
+                    </div>                    
+                <div class="station-table-toolbar">
+
+                    <div class="station-search">
+                        <input
+                            type="text"
+                            id="stationTableSearch"
+                            placeholder="Search station name or city..."
+                        >
+                    </div>
+
+                    <div class="station-table-count" id="stationTableCount">
+                        Loading records...
+                    </div>
+
+                </div>
+
+                <div id="stationDetailsTable" class="table-container">
+                    Loading station details...
+                </div>
+                </div>
+
+                <p class="data-disclaimer">
+                    Station averages are calculated from available valid daily
+                    observations. Differences in data availability should be
+                    considered when comparing stations.
+                </p>
+
+            </div>
+            
+            <!-- DATA QUALITY -->
+            <div class="dashboard-page" id="page-quality">
+
+                <!-- PAGE HEADING -->
+                <div class="overview-heading">
+                    <div>
+                        <span class="section-label">DATA RELIABILITY</span>
+                        <h3>Measurement Data Quality</h3>
+                        <p>
+                            Understand missing records, flagged observations,
+                            and daily measurement completeness.
+                        </p>
+
+                        <p class="quality-scope-note">
+                            These metrics evaluate the completeness and reliability
+                            of the complete 2024 dataset. They remain independent
+                            of the dashboard filters.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- DATA QUALITY SUMMARY CARDS -->
+                <div class="quality-summary-grid">
+
+                    <div class="quality-summary-card">
+                        <div class="quality-summary-icon">
+                            <i data-lucide="database"></i>
+                        </div>
+                        <div>
+                            <p>Data Completeness</p>
+                            <h3 id="qualityCompleteness">91.14%</h3>
+                        </div>
+                    </div>
+
+                    <div class="quality-summary-card">
+                        <div class="quality-summary-icon">
+                            <i data-lucide="calendar-x"></i>
+                        </div>
+                        <div>
+                            <p>Missing Station-Days</p>
+                            <h3 id="qualityMissingRecords">2,220</h3>
+                        </div>
+                    </div>
+
+                    <div class="quality-summary-card">
+                        <div class="quality-summary-icon">
+                            <i data-lucide="check-circle"></i>
+                        </div>
+                        <div>
+                            <p>Valid Observations</p>
+                            <h3 id="qualityValidRecords">22,837</h3>
+                        </div>
+                    </div>
+
+                    <div class="quality-summary-card">
+                        <div class="quality-summary-icon">
+                            <i data-lucide="alert-triangle"></i>
+                        </div>
+                        <div>
+                            <p>Flagged Observations</p>
+                            <h3 id="qualityFlaggedRecords">5</h3>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- DATA COMPLETENESS CHART -->
+                <div class="dashboard-chart-card">
+
+                    <div class="chart-card-heading">
+                        <div>
+                            <h4>Data Completeness by City and Pollutant</h4>
+                            <p>
+                                Percentage of observed daily records within
+                                each station-pollutant reporting period.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div id="qualityCompletenessChart" class="chart-container">
+                        Loading completeness chart...
+                    </div>
+                </div>
+                <!-- MISSING DATA ANALYSIS -->
+                <div class="dashboard-chart-card">
+
+                    <div class="chart-card-heading">
+                        <div>
+                            <h4>Missing Records by Monitoring Station</h4>
+                            <p>
+                                Top station-pollutant combinations with the
+                                highest number of missing daily records.
+                            </p>
+                        </div>
+                    </div>
+                    <div id="missingStationChart" class="chart-container">
+                        Loading station missing-data analysis...
+                    </div>
+                </div>
+                <div class="dashboard-chart-card">
+
+                    <div class="chart-card-heading">
+                        <div>
+                            <h4>Monthly Missing Records Trend</h4>
+                            <p>
+                                Distribution of missing station-day records
+                                across the months of 2024.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div id="monthlyMissingChart" class="chart-container">
+                        Loading monthly missing-data analysis...
+                    </div>
+
+                </div>
+                <!-- MISSING DATA INTERPRETATION -->
+
+            <div class="quality-information-note">
+                <i data-lucide="info"></i>
+                <p>
+                    Missing records vary across monitoring stations and months.
+                    September recorded the highest number of missing station-day
+                    records (287), while December recorded the lowest (86).
+                    These patterns identify reporting gaps but do not establish
+                    their causes. Possible reasons include station downtime,
+                    maintenance or interruptions in data collection; these causes
+                    have not been independently verified.
+                </p>
+            </div>
+
+                <!-- DATA VALIDATION DETAILS -->
+                <div class="dashboard-chart-card quality-details-card">
+
+                    <div class="chart-card-heading">
+                        <div>
+                            <h4>Data Validation Summary</h4>
+                            <p>Overview of the dataset validation checks.</p>
+                        </div>
+                    </div>
+
+                    <div class="quality-validation-grid">
+
+                        <div class="quality-validation-item">
+                            <span class="validation-status success">
+                                <i data-lucide="check-circle"></i>
+                            </span>
+                            <div>
+                                <h5>Required Columns</h5>
+                                <p>All nine required columns are present.</p>
+                            </div>
+                        </div>
+
+                        <div class="quality-validation-item">
+                            <span class="validation-status success">
+                                <i data-lucide="check-circle"></i>
+                            </span>
+                            <div>
+                                <h5>Pollutant Names and Units</h5>
+                                <p>No invalid pollutant names or units detected.</p>
+                            </div>
+                        </div>
+
+                        <div class="quality-validation-item">
+                            <span class="validation-status success">
+                                <i data-lucide="check-circle"></i>
+                            </span>
+                            <h5>Date Validation</h5>
+                            <p>No invalid dates detected. 10,354 valid source records outside the 2024 study period were excluded.</p>
+                        </div>
+
+                        <div class="quality-validation-item">
+                            <span class="validation-status success">
+                                <i data-lucide="check-circle"></i>
+                            </span>
+                            <div>
+                                <h5>Duplicate Records</h5>
+                                <p>No duplicate station-day-pollutant records.</p>
+                            </div>
+                        </div>
+
+                        <div class="quality-validation-item">
+                            <span class="validation-status warning">
+                                <i data-lucide="alert-triangle"></i>
+                            </span>
+                            <div>
+                                <h5>Negative Minimum Concentrations</h5>
+                                <p>Five observations flagged for negative minimum values.</p>
+                            </div>
+                        </div>
+
+                        <div class="quality-validation-item">
+                            <span class="validation-status success">
+                                <i data-lucide="check-circle"></i>
+                            </span>
+                            <div>
+                                <h5>Station Identifiers</h5>
+                                <p>No invalid or empty station identifiers detected.</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- DATA QUALITY NOTE -->
+                <div class="quality-information-note">
+                    <i data-lucide="info"></i>
+                    <p>
+                        Completeness is calculated within each station-pollutant's
+                        observed reporting period. Missing station-days do not
+                        necessarily indicate that a station was operational but
+                        failed to report. Flagged observations are retained in
+                        the source dataset and excluded from valid observations.
+                    </p>
+                </div>
+            </div>
+                
+            <!-- ================================= -->
+            <!-- WEATHER INTEGRATION ANALYSIS -->
+            <!-- ================================= -->
+
+            <div class="dashboard-page" id="page-weather">
+
+                <!-- PAGE HEADING -->
+                <div class="overview-heading">
+                    <div>
+                        <span class="section-label">ENVIRONMENTAL ANALYTICS</span>
+                        <h3>Weather and Pollution Analysis</h3>
+                        <p>
+                            Explore the relationship between daily weather
+                            conditions and PM2.5 and PM10 concentrations
+                            across Mumbai and Pune during 2024.
+                        </p>
+                    </div>
+                    <span class="historical-tag">2024 DATA</span>
+                </div>
+
+                <!-- WEATHER SUMMARY CARDS -->
+                <div class="dashboard-stats">
+
+                    <div class="dashboard-stat-card">
+                        <div class="dashboard-stat-top">
+                            <span>Correlation Analysis Records</span>
+                            <span class="stat-icon">
+                                <i data-lucide="database"></i>
+                            </span>
+                        </div>
+                        <h2>1,464</h2>
+                        <p>1,464 daily records across two cities and two pollutants</p>
+                    </div>
+
+                    <div class="dashboard-stat-card">
+                        <div class="dashboard-stat-top">
+                            <span>Study Duration</span>
+                            <span class="stat-icon">
+                                <i data-lucide="calendar-days"></i>
+                            </span>
+                        </div>
+                        <h2>366</h2>
+                        <p>Days per city-pollutant combination</p>
+                    </div>
+
+                    <div class="dashboard-stat-card">
+                        <div class="dashboard-stat-top">
+                            <span>Cities Analysed</span>
+                            <span class="stat-icon">
+                                <i data-lucide="map-pin"></i>
+                            </span>
+                        </div>
+                        <h2>2</h2>
+                        <p>Mumbai and Pune</p>
+                    </div>                    
+                <!-- WEATHER VARIABLES USED IN CORRELATION -->
+                <div class="dashboard-stat-card">
+                    <div class="dashboard-stat-top">
+                        <span>Weather Variables Analysed</span>
+                        <span class="stat-icon orange">
+                            <i data-lucide="cloud-sun"></i>
+                        </span>
+                    </div>
+                    <h2>5</h2>
+                    <p>Of 8 variables retrieved, 5 were used in correlation analysis</p>
+                </div>
+                </div>
+
+                <!-- CORRELATION HEATMAP -->
+                <div class="dashboard-chart-card chart-large">
+
+                    <div class="chart-card-heading">
+                        <div>
+                            <h3>
+                                <i data-lucide="grid-3x3"></i>
+                                Weather and Pollution Correlation
+                            </h3>
+                            <p>
+                                Pearson correlation coefficients between
+                                weather variables and daily pollutant concentrations.
+                            </p>
+                        </div>
+
+                        <span class="chart-icon teal">
+                            <i data-lucide="chart-no-axes-combined"></i>
+                        </span>
+                    </div>
+                    <div id="weatherCorrelationHeatmap" class="weather-heatmap"></div>
+
+                    <p class="chart-description">
+                        Negative values indicate that higher values of a
+                        weather variable were associated with lower pollutant
+                        concentrations in the analysed daily observations.
+                    </p>
+
+                </div>
+
+                <!-- WEATHER CORRELATION INSIGHTS -->
+
+                <div class="dashboard-chart-card weather-insights-card">
+
+                    <div class="chart-card-heading">
+                        <div>
+                            <h3>
+                                <i data-lucide="lightbulb"></i>
+                                Key Weather Analysis Insights
+                            </h3>
+                            <p>
+                                Important patterns observed in the 2024
+                                weather and pollution correlation analysis.
+                            </p>
+                        </div>
+
+                        <span class="chart-icon teal">
+                            <i data-lucide="chart-no-axes-combined"></i>
+                        </span>
+                    </div>
+
+                    <div
+                        id="weatherCorrelationInsights"
+                        class="weather-insights-grid">
+                    </div>
+
+                    <div class="quality-information-note">
+                        <i data-lucide="info"></i>
+                        <p>
+                            These findings describe statistical associations,
+                            not causal relationships. Weather data represents
+                            city-level conditions rather than individual
+                            monitoring station measurements.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- WEATHER INTEGRATION METHODOLOGY -->
+
+                <div class="dashboard-chart-card weather-methodology-card">
+
+                    <div class="chart-card-heading">
+                        <div>
+                            <h3>Weather Integration Methodology</h3>
+                            <p>How weather observations were collected and matched with pollution records.</p>
+                        </div>
+                        <span class="chart-icon teal">
+                            <i data-lucide="workflow"></i>
+                        </span>
+                    </div>                   
+                    <div class="dashboard-stats weather-methodology-stats">
+
+                        <!-- WEATHER DATA SOURCE -->
+                        <div class="dashboard-stat-card">
+                            <div class="dashboard-stat-top">
+                                <span>Weather Data Source</span>
+                                <span class="stat-icon">
+                                    <i data-lucide="cloud-sun"></i>
+                                </span>
+                            </div>
+                            <h2>Open-Meteo</h2>
+                            <p>Historical weather observations</p>
+                        </div>
+
+                        <!-- MATCHING METHOD -->
+                        <div class="dashboard-stat-card">
+                            <div class="dashboard-stat-top">
+                                <span>Matching Method</span>
+                                <span class="stat-icon">
+                                    <i data-lucide="git-merge"></i>
+                                </span>
+                            </div>
+                            <h2>City + Date</h2>
+                            <p>Daily pollution-weather data matching</p>
+                        </div>
+
+                        <!-- INTEGRATED RECORDS -->
+                        <div class="dashboard-stat-card">
+                            <div class="dashboard-stat-top">
+                                <span>Integrated Pollution Records</span>
+                                <span class="stat-icon">
+                                    <i data-lucide="database"></i>
+                                </span>
+                            </div>
+                            <h2>25,062</h2>
+                            <p>Pollution records successfully matched with weather data</p>
+                        </div>
+
+                        <!-- UNMATCHED RECORDS -->
+                        <div class="dashboard-stat-card">
+                            <div class="dashboard-stat-top">
+                                <span>Unmatched Records</span>
+                                <span class="stat-icon">
+                                    <i data-lucide="check-circle"></i>
+                                </span>
+                            </div>
+                            <h2>0</h2>
+                            <p>0 unmatched out of 25,062 pollution records</p>
+                        </div>
+
+                    </div>
+
+                    <div class="quality-information-note">
+                        <i data-lucide="info"></i>
+                        <p>
+                            Weather observations were matched with pollution
+                            records using city name and date. Weather data
+                            represents city-level conditions rather than
+                            individual monitoring - station measurements.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- WEATHER VARIABLES -->
+                <div class="dashboard-chart-card weather-parameters-card">
+
+                    <div class="chart-card-heading">
+                        <div>
+                            <h3>Weather Parameters Analysed</h3>
+                            <p>Five environmental variables included in the analysis.</p>
+                        </div>
+                    </div>
+
+                    <div class="quality-validation-grid">
+
+                        <div class="quality-validation-item">
+                            <span class="validation-status success">
+                                <i data-lucide="thermometer"></i>
+                            </span>
+                            <div>
+                                <h5>Temperature</h5>
+                                <p>Daily mean temperature (°C).</p>
+                            </div>
+                        </div>
+
+                        <div class="quality-validation-item">
+                            <span class="validation-status success">
+                                <i data-lucide="cloud-rain"></i>
+                            </span>
+                            <div>
+                                <h5>Precipitation</h5>
+                                <p>Daily accumulated precipitation (mm).</p>
+                            </div>
+                        </div>
+
+                        <div class="quality-validation-item">
+                            <span class="validation-status success">
+                                <i data-lucide="droplets"></i>
+                            </span>
+                            <div>
+                                <h5>Relative Humidity</h5>
+                                <p>Daily mean relative humidity (%).</p>
+                            </div>
+                        </div>
+
+                        <div class="quality-validation-item">
+                            <span class="validation-status success">
+                                <i data-lucide="wind"></i>
+                            </span>
+                            <div>
+                                <h5>Wind Speed</h5>
+                                <p>Daily mean wind speed (km/h).</p>
+                            </div>
+                        </div>
+
+                        <div class="quality-validation-item">
+                            <span class="validation-status success">
+                                <i data-lucide="cloud"></i>
+                            </span>
+                            <div>
+                                <h5>Cloud Cover</h5>
+                                <p>Daily mean cloud cover (%).</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>                
+            <!-- METHODOLOGY AND LIMITATIONS -->
+
+            <div class="dashboard-chart-card weather-methodology-details">
+
+                <div class="chart-card-heading">
+                    <div>
+                        <h3>Weather Data Collection and Integration</h3>
+                        <p>Data source, collection process and validation results.</p>
+                    </div>
+                    <span class="chart-icon teal">
+                        <i data-lucide="database"></i>
+                    </span>
+                </div>
+
+                <p>
+                    Historical daily weather observations were collected
+                    from the Open-Meteo Historical Weather API for Pune
+                    and Mumbai between 1 January and 31 December 2024.
+                    Representative city-centre coordinates were used
+                    to retrieve eight weather variables.
+                </p>
+
+                <p>
+                    Weather observations were integrated with air-quality
+                    records using a left join on city name and calendar date.
+                    The integration matched all 25,062 pollution records
+                    with zero unmatched records. The weather dataset
+                    contained 732 unique city-date observations, with
+                    366 observations per city.
+                </p>
+
+                <p>
+                    All eight weather variables were checked for missing
+                    values, and no missing values or duplicate city-date
+                    records were found. Weather observations represent
+                    city-level conditions rather than measurements at
+                    individual air-quality monitoring stations.
+                </p>
+
+                <div class="quality-information-note">
+                    <i data-lucide="info"></i>
+                    <p>
+                        Correlation indicates statistical association
+                        and does not establish causation.
+                    </p>
+                </div>
+
+            </div>
+
+                <p class="data-disclaimer">
+                    Weather analysis is based on 2024 daily observations
+                    from Mumbai and Pune. Results are exploratory and
+                    should not be interpreted as causal relationships.
+                </p>
+
+            </div>
+            
+                <!-- DATASET EXPLORER -->
+                <div class="dashboard-page" id="page-dataset">
+
+                    <!-- PAGE HEADING -->
+                    <div class="overview-heading">
+                        <div>
+                            <span class="section-label">DATA EXPLORATION</span>
+                            <h3>Explore Air Quality Records</h3>
+                            <p>
+                                Search, filter and inspect historical air-quality
+                                measurements from monitoring stations.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- DATASET SUMMARY CARDS -->
+                    <div class="dataset-summary-grid">
+
+                        <div class="dataset-summary-card">
+                            <div class="dataset-summary-icon">
+                                <i data-lucide="database"></i>
+                            </div>
+                            <div>
+                                <p>Total Records</p>
+                                <h3 id="datasetTotalRecords">25,062</h3>
+                            </div>
+                        </div>
+
+                        <div class="dataset-summary-card">
+                            <div class="dataset-summary-icon">
+                                <i data-lucide="check-circle"></i>
+                            </div>
+                            <div>
+                                <p>Observed Records</p>
+                                <h3 id="datasetObservedRecords">22,842</h3>
+                            </div>
+                        </div>
+
+                        <div class="dataset-summary-card">
+                            <div class="dataset-summary-icon">
+                                <i data-lucide="calendar-x"></i>
+                            </div>
+                            <div>
+                                <p>Missing Records</p>
+                                <h3 id="datasetMissingRecords">2,220</h3>
+                            </div>
+                        </div>
+
+                        <div class="dataset-summary-card">
+                            <div class="dataset-summary-icon">
+                                <i data-lucide="alert-triangle"></i>
+                            </div>
+                            <div>
+                                <p>Flagged Records</p>
+                                <h3 id="datasetFlaggedRecords">5</h3>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- DATASET FILTERS -->
+                    <div class="dashboard-chart-card dataset-filter-card">
+
+                        <div class="chart-card-heading">
+                            <div>
+                                <h4>Search and Filter Records</h4>
+                                <p>Find specific measurements using the filters below.</p>
+                            </div>
+                        </div>
+
+                        <div class="dataset-filter-grid">
+
+                            <div class="dataset-filter-field dataset-search-field">
+                                <label for="datasetSearch">Search Station</label>
+                                <input
+                                    type="text"
+                                    id="datasetSearch"
+                                    placeholder="Search station name or ID..."
+                                >
+                            </div>
+
+                            <div class="dataset-filter-field">
+                                <label for="datasetCityFilter">City</label>
+                                <select id="datasetCityFilter">
+                                    <option value="All">All Cities</option>
+                                    <option value="Mumbai">Mumbai</option>
+                                    <option value="Pune">Pune</option>
+                                </select>
+                            </div>
+
+                            <div class="dataset-filter-field">
+                                <label for="datasetPollutantFilter">Pollutant</label>
+                                <select id="datasetPollutantFilter">
+                                    <option value="All">All Pollutants</option>
+                                    <option value="PM2.5">PM2.5</option>
+                                    <option value="PM10">PM10</option>
+                                </select>
+                            </div>
+
+                            <div class="dataset-filter-field">
+                                <label for="datasetStatusFilter">Record Status</label>
+                                <select id="datasetStatusFilter">
+                                    <option value="All">All Records</option>
+                                    <option value="observed">Observed</option>
+                                    <option value="missing">Missing</option>
+                                    <option value="flagged">Flagged</option>
+                                </select>
+                            </div>
+
+                            <div class="dataset-filter-field">
+                                <label for="datasetStartDate">From Date</label>
+                                <input
+                                    type="date"
+                                    id="datasetStartDate"
+                                    value="2024-01-01"
+                                    min="2024-01-01"
+                                    max="2024-12-31"
+                                >
+                            </div>
+
+                            <div class="dataset-filter-field">
+                                <label for="datasetEndDate">To Date</label>
+                                <input
+                                    type="date"
+                                    id="datasetEndDate"
+                                    value="2024-12-31"
+                                    min="2024-01-01"
+                                    max="2024-12-31"
+                                >
+                            </div>
+
+                        </div>
+
+                        <div class="dataset-filter-actions">
+                            <span id="datasetFilterCount">
+                                Showing all 25,062 records
+                            </span>
+
+                            <button id="resetDatasetFilters" type="button">
+                                <i data-lucide="rotate-ccw"></i>
+                                Reset Filters
+                            </button>
+                        </div>
+
+                    </div>
+
+                    <!-- DATASET TABLE -->
+                    <div class="dashboard-chart-card dataset-table-card">
+
+                        <div class="chart-card-heading">
+                            <div>
+                                <h4>Air Quality Measurement Records</h4>
+                                <p>
+                                    Detailed daily measurements from monitoring
+                                    stations across the selected locations.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="dataset-table-legend">
+                            <span><i class="status-dot observed-dot"></i> Observed</span>
+                            <span><i class="status-dot missing-dot"></i> Missing</span>
+                            <span><i class="status-dot flagged-dot"></i> Flagged</span>
+                        </div>
+
+                    <!-- TABLE INFORMATION -->
+                    <div class="dataset-table-summary">
+
+                        <div class="dataset-summary-heading">
+                            <i data-lucide="info"></i>
+                            <h4>About These Records</h4>
+                        </div>
+
+                        <p>
+                            This table contains daily air quality measurement records
+                            collected from monitoring stations across Mumbai and Pune
+                            during 2024. Each row represents one station, one pollutant,
+                            and one date.
+                        </p>
+
+                        <div class="dataset-column-explanations">
+
+                            <div>
+                                <strong>Mean, Minimum and Maximum</strong>
+                                <span>Daily pollutant concentration values in µg/m³.</span>
+                            </div>
+
+                            <div>
+                                <strong>Readings (n)</strong>
+                                <span>Number of hourly measurements used to calculate the daily aggregate.</span>
+                            </div>
+
+                            <div>
+                                <strong>Observed</strong>
+                                <span>
+                                    A daily measurement record is available; it may be valid or flagged.
+                                </span>
+                            </div>
+
+                            <div>
+                                <strong>Missing</strong>
+                                <span>No measurement was available for that station and date.</span>
+                            </div>
+
+                            <div>
+                                <strong>Flagged</strong>
+                                <span>Measurement retained in the dataset but identified by a data validation check.</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                        <div class="dataset-table-container">
+
+                            <table class="dataset-table">
+
+                                <thead>
+                                    <tr>
+                                        <th data-sort="date">Date ↕</th>
+                                        <th data-sort="city_name">City ↕</th>
+                                        <th data-sort="station">Monitoring Station ↕</th>
+                                        <th data-sort="pollutant">Pollutant ↕</th>
+                                        <th data-sort="mean">Mean ↕</th>
+                                        <th data-sort="min">Minimum ↕</th>
+                                        <th data-sort="max">Maximum ↕</th>
+                                        <th data-sort="n">Readings (n) ↕</th>
+                                        <th data-sort="status">Status ↕</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody id="datasetTableBody">
+                                    <tr>
+                                        <td colspan="9" class="dataset-loading">
+                                            Loading dataset records...
+                                        </td>
+                                    </tr>
+                                </tbody>
+
+                            </table>
+
+                        </div>
+
+                        <!-- PAGINATION -->
+                        <div class="dataset-pagination">
+
+                            <span id="datasetPageInfo">
+                                Page 1 of 1
+                            </span>
+
+                            <div class="dataset-pagination-controls">
+
+                                <label for="datasetPageSize">Rows:</label>
+
+                                <select id="datasetPageSize">
+                                    <option value="10">10</option>
+                                    <option value="25">25</option>
+                                    <option value="50">50</option>
+                                </select>
+
+                                <button id="datasetPrevPage" type="button" disabled>
+                                    <i data-lucide="chevron-left"></i>
+                                </button>
+
+                                <button id="datasetNextPage" type="button">
+                                    <i data-lucide="chevron-right"></i>
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- DATASET INFORMATION -->
+                    <div class="quality-information-note">
+                        <i data-lucide="info"></i>
+                        <p>
+                            Missing records represent unavailable daily measurements.
+                            Flagged records contain validation issues and are retained
+                            for transparency. The n column represents the number of
+                            hourly readings contributing to a daily aggregate.
+                        </p>
+                    </div>
+
+                </div> 
+
+            </div> 
+
+        </div> 
+
+    </section> 
+        <!-- ================================= -->
+        <!-- AIRSCOPE FOOTER -->
+        <!-- ================================= -->
+
+    <footer class="footer">
+
+            <div class="footer-main">
+
+                <!-- BRAND INFORMATION -->
+
+                <div class="footer-brand">
+
+                    <a href="#home" class="logo">
+                        <span class="logo-icon">
+                            <i data-lucide="wind"></i>
+                        </span>
+
+                        <span>
+                            Air<span class="logo-highlight">Scope</span>
+                        </span>
+                    </a>
+
+                    <p>
+                        Turning environmental data into meaningful insights.
+                        Exploring historical air quality patterns across
+                        Mumbai and Pune.
+                    </p>
+
+                    <div class="footer-location">
+                        <i data-lucide="map-pin"></i>
+                        Maharashtra, India
+                    </div>
+
+                </div>
+
+
+                <!-- QUICK LINKS -->
+
+                <div class="footer-links">
+
+                    <h4>Explore</h4>
+
+                    <a href="#home">Home</a>
+                    <a href="#about">About AirScope</a>
+                    <a href="#features">Features</a>
+                    <a href="#dataset">Dataset</a>
+
+                </div>
+
+
+                <!-- STUDY INFORMATION -->
+
+                <div class="footer-study">
+
+                    <h4>Research Overview</h4>
+
+                    <div>
+                        <span>Study Period</span>
+                        <strong>January – December 2024</strong>
+                    </div>
+
+                    <div>
+                        <span>Study Locations</span>
+                        <strong>Mumbai & Pune</strong>
+                    </div>
+
+                    <div>
+                        <span>Pollutants</span>
+                        <strong>PM2.5 & PM10</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+
+                <p>
+                    © 2026 AirScope | Air Quality Exposure Explorer
+                </p>
+
+                <p>
+                    Historical data analysis · 2024
+                </p>
+
+                <a href="#home" class="footer-back-top">
+                    Back to top
+                    <i data-lucide="arrow-up"></i>
+                </a>
+
+            </div>
+
+        </footer>
+    <!-- JAVASCRIPT -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,18 @@
+WEATHER INTEGRATION VALIDATION
+=============================================
+Pollution city-date combinations: 732
+Weather city-date combinations: 732
+Matched pollution dates: 732
+Unmatched pollution dates: 0
+Unmatched weather dates: 0
+Duplicate weather rows: 24330
+
+Weather cities:
+['Mumbai' 'Pune']
+
+Weather date range: 2024-01-01 00:00:00 to 2024-12-31 00:00:00
+
+Unmatched pollution records:
+Empty DataFrame
+Columns: [city_name, date, _merge]
+Index: []
