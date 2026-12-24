@@ -1,5 +1,7 @@
 # AirScope – Air Quality Exposure Pattern Explorer
 
+**Live demo:** https://vaiishnavi-1350.github.io/Air-Quality-Exposure-Explorer/frontend/
+
 AirScope is a data analysis and interactive dashboard project that explores air-quality patterns across monitoring stations in **Mumbai and Pune, India**, using 2024 daily observations. It focuses on two pollutants — **PM2.5** and **PM10** — and brings together data validation, missing-data analysis, station comparisons, threshold-exceedance analysis, and weather context.
 
 The project is designed to make air-quality data easier to inspect and compare while clearly communicating data-quality issues and analytical limitations.

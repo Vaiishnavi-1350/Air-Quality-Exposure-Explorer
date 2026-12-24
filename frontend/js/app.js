@@ -4852,6 +4852,7 @@ function renderWeatherCorrelationInsights(rows, variables) {
         );
         updateFilteredOverviewCards(filteredKpiData);
         renderOverviewTrendChart(filteredData);
+        document.dispatchEvent(new CustomEvent("airscope:filtered", { detail: filteredData }));
         renderOverviewStationChart(filteredData);
         // Pollution Trends page
         renderPollutionChart("monthlyTrendChart", filteredData, "monthly");
